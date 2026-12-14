@@ -1,6 +1,6 @@
 ---
 deployment:
   tasks:
-    - export DEPLOYPATH=/home/megapower/public_html/
+    - export DEPLOYPATH=/home/sites/40a/a/a3f26e4b16/public_html/
     - /bin/cp -R index.html $DEPLOYPATH
     - /bin/cp -R img $DEPLOYPATH
