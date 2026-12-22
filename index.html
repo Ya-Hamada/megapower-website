@@ -215,20 +215,15 @@ body.mo #sheet{opacity:1;pointer-events:auto}body.mo #sheet a{transform:none}
 #ranges .bw{height:3px;border-radius:3px;background:rgba(11,10,26,.08);overflow:hidden}
 #ranges .bw i{display:block;height:100%;background:var(--or);transform-origin:0 50%;transform:scaleX(0)}
 #ranges .trk{display:flex;gap:24px;padding-inline:max(20px,(100vw - 1240px)/2);will-change:transform}
-.rc{flex:none;position:relative;width:min(78vw,520px);height:min(58svh,560px);border-radius:32px;overflow:hidden;padding:36px;display:flex;flex-direction:column;color:#fff;isolation:isolate;transition:transform .6s var(--ease)}
-.rc:hover{transform:translateY(-8px)}
+.rc{flex:none;position:relative;width:min(78vw,560px);height:min(60svh,580px);border-radius:32px;overflow:hidden;padding:34px;display:flex;flex-direction:column;color:#fff;isolation:isolate;background:#0b0838;transition:transform .6s var(--ease),box-shadow .6s var(--ease)}
+.rc:hover{transform:translateY(-8px);box-shadow:0 40px 70px -40px rgba(11,10,26,.6)}
+.rc::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(5,4,13,.78),rgba(5,4,13,.15) 42%,rgba(5,4,13,0) 60%,rgba(5,4,13,.55))}
 .rc h3{font-size:clamp(28px,2.6vw,38px);max-width:9em}
-.rc p{margin-top:12px;color:rgba(255,255,255,.75);max-width:22em;font-size:16px}
-.rc .n{margin-top:auto;display:flex;align-items:center;justify-content:space-between;font-weight:600;position:relative;z-index:2}
-.rc .n span{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;background:rgba(255,255,255,.16);backdrop-filter:blur(10px)}
-.rc img{position:absolute;z-index:-1;right:-6%;bottom:8%;width:74%;max-height:62%;object-fit:contain;filter:drop-shadow(0 40px 40px rgba(0,0,0,.4));transition:transform 1s var(--ease)}
-.rc:hover img{transform:scale(1.06) rotate(-2deg)}
-.rc.a{background:radial-gradient(120% 90% at 80% 90%,#3b2fc0,#191272 55%,#0b0838)}
-.rc.b{background:radial-gradient(120% 90% at 80% 90%,#ffd27a,#FCA02D 45%,#e0640c);color:#1c0f00}
-.rc.b p{color:rgba(28,15,0,.72)}.rc.b .n span{background:rgba(28,15,0,.12)}
-.rc.c{background:radial-gradient(120% 90% at 80% 90%,#2b2b3a,#111118 60%)}
-.rc.d{background:#fff;color:var(--ink);box-shadow:0 30px 60px -40px rgba(11,10,26,.4)}
-.rc.d p{color:var(--soft)}.rc.d .n span{background:var(--mist)}
+.rc p{margin-top:12px;color:rgba(255,255,255,.82);max-width:22em;font-size:16px}
+.rc .n{margin-top:auto;display:flex;align-items:center;justify-content:space-between;font-weight:600}
+.rc .n span{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;background:rgba(255,255,255,.16);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.rc img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.rc:hover img{transform:scale(1.06)}
 @media(max-width:900px){#ranges{height:auto;min-height:0;padding:100px 0 90px}#ranges .bw{display:none}#ranges .pin{height:auto}#ranges .trk{overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:20px;scrollbar-width:none}.rc{scroll-snap-align:center;height:520px}}
 </style>
 <section id="ranges" class="lt">
@@ -247,7 +242,7 @@ body.mo #sheet{opacity:1;pointer-events:auto}body.mo #sheet a{transform:none}
 #water .st{display:grid;gap:clamp(70px,14vh,140px);padding-top:20px}
 #water .st h2{margin-bottom:24px}
 #water .sp{display:grid;grid-template-columns:120px minmax(0,1fr);gap:24px;align-items:center;padding-top:34px;border-top:1px solid rgba(255,255,255,.14)}
-#water .sp img{width:120px;height:120px;object-fit:contain;filter:drop-shadow(0 20px 30px rgba(0,0,0,.5))}
+#water .sp img{width:120px;height:150px;object-fit:cover;border-radius:18px;box-shadow:0 20px 40px -20px rgba(0,0,0,.7)}
 #water .sp h3{font-size:26px;margin-bottom:8px}
 #water .sp p{color:rgba(255,255,255,.7);font-size:16px}
 #water .sp ul{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
@@ -262,6 +257,31 @@ body.mo #sheet{opacity:1;pointer-events:auto}body.mo #sheet a{transform:none}
 <div id="wsp"></div>
 </div>
 </div></section>
+
+<style>
+#focus{background:var(--blk);padding:clamp(100px,14vh,160px) 0 110px;overflow:hidden}
+#focus .hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:40px}
+#focus .nv{display:flex;gap:10px}
+#focus .nv button{width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.1);color:#fff;font-size:20px;cursor:pointer;transition:background .25s}
+#focus .nv button:hover{background:rgba(255,255,255,.2)}
+#ftrk{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0 max(20px,(100vw - 1240px)/2) 10px;scroll-padding-inline:max(20px,(100vw - 1240px)/2)}
+#ftrk::-webkit-scrollbar{display:none}
+.fc{flex:none;width:min(72vw,340px);aspect-ratio:2/3;scroll-snap-align:start;position:relative;border-radius:28px;overflow:hidden;border:0;padding:0;cursor:pointer;text-align:left;color:#fff;font:inherit;background:#0b0838;isolation:isolate}
+.fc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease)}
+.fc:hover img{transform:scale(1.06)}
+.fc::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(5,4,13,.92),rgba(5,4,13,.35) 38%,rgba(5,4,13,0) 60%)}
+.fc div{position:absolute;left:22px;right:22px;bottom:22px}
+.fc small{color:var(--or);font-weight:600;font-size:13px}
+.fc h3{font-size:24px;letter-spacing:-.02em;line-height:1.15;margin:4px 0 8px}
+.fc p{font-size:14px;color:rgba(255,255,255,.72)}
+.fc p b{color:#fff;font-weight:600}
+.fc .pl{position:absolute;right:16px;top:16px;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.16);backdrop-filter:blur(10px);display:grid;place-items:center;font-size:20px;line-height:1;transition:transform .4s var(--ease),background .3s}
+.fc:hover .pl{transform:rotate(90deg);background:var(--or);color:#160d00}
+</style>
+<section id="focus">
+<div class="wrap hd"><div><span class="eye rv">In focus</span><h2 class="big rv">Every product,<br>in its element.</h2></div><div class="nv"><button id="fp" aria-label="Previous">←</button><button id="fn2" aria-label="Next">→</button></div></div>
+<div id="ftrk" tabindex="0" aria-label="Product spotlights"></div>
+</section>
 
 <style>
 #products{background:#fff;color:var(--ink);padding:clamp(100px,14vh,160px) 0 120px}
@@ -289,22 +309,24 @@ dialog::backdrop{background:rgba(5,4,13,.6);backdrop-filter:blur(8px)}
 dialog[open]{animation:dg .5s var(--ease)}
 @keyframes dg{from{opacity:0;transform:translateY(30px) scale(.97)}}
 #dlg .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-#dlg .im{background:var(--mist);display:grid;place-items:center;padding:40px;min-height:340px}
+#dlg .im{background:var(--mist);display:grid;place-items:center;padding:40px;min-height:340px;position:relative;overflow:hidden}
 #dlg .im img{max-height:380px;width:auto;object-fit:contain}
+#dlg .im.sc{padding:0}#dlg .im.sc img{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:cover}
+#dlg .im .co{position:absolute;right:14px;bottom:14px;width:96px;height:96px;border-radius:20px;background:rgba(255,255,255,.92);padding:8px;display:none}#dlg .im.sc .co{display:block}#dlg .im .co img{position:static;width:100%;height:100%;object-fit:contain}
 #dlg .tx{padding:40px 36px;display:flex;flex-direction:column;gap:14px}
 #dlg h3{font-size:clamp(28px,3vw,38px)}
 #dlg .zs{display:flex;flex-wrap:wrap;gap:8px}
 #dlg .zs span{padding:8px 14px;border-radius:999px;background:var(--mist);font-size:15px;font-weight:500}
 #dlg .x{position:absolute;right:14px;top:14px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;font-size:22px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.12)}
 #dlg .btn{align-self:flex-start;margin-top:auto}
-@media(max-width:700px){#dlg .in{grid-template-columns:1fr}#dlg .im{min-height:240px;padding:24px}#dlg .im img{max-height:220px}#dlg .tx{padding:26px 22px}}
+@media(max-width:700px){#dlg .in{grid-template-columns:1fr}#dlg .im{min-height:280px;padding:24px}#dlg .im img{max-height:220px}#dlg .tx{padding:26px 22px}}
 </style>
 <section id="products" class="lt">
 <div class="wrap hd"><h2 class="big rv">Find the part.</h2><p class="lede rv">Every product we stock, with the sizes we carry. Tap one to ask about price and availability.</p></div>
 <div id="ptools"><div class="wrap"><div id="chips" role="group" aria-label="Filter by range"></div><input id="q" type="search" placeholder="Search products" aria-label="Search products"></div></div>
 <div class="wrap"><div id="grid"></div><p id="none">Nothing matches that search. Try a size like “5 kW” or a word like “pump”.</p></div>
 </section>
-<dialog id="dlg" aria-label="Product details" data-lenis-prevent><div class="in"><div class="im"><img alt=""></div><div class="tx"><small></small><h3></h3><p class="d" style="color:var(--soft)"></p><div class="zs"></div><a class="btn dk" target="_blank" rel="noopener">Ask on WhatsApp</a></div></div><button class="x" aria-label="Close">×</button></dialog>
+<dialog id="dlg" aria-label="Product details" data-lenis-prevent><div class="in"><div class="im"><img class="mi" alt=""><div class="co"><img alt=""></div></div><div class="tx"><small></small><h3></h3><p class="d" style="color:var(--soft)"></p><div class="zs"></div><a class="btn dk" target="_blank" rel="noopener">Ask on WhatsApp</a></div></div><button class="x" aria-label="Close">×</button></dialog>
 
 <style>
 #packages{position:relative;background:var(--blk);padding:clamp(110px,16vh,180px) 0;overflow:hidden}
@@ -459,13 +481,24 @@ sp.innerHTML=sp.textContent.trim().split(/\s+/).map(w=>w[0]=='*'?`<span class="w
 const words=$$('#say .w');
 
 /* ranges */
-const RC={solar:['a','battery_lithium_10_2_kwh'],water:['b','submersible_pump_set_1_1_kw_1'],appl:['c','air_conditioner_acdc_12000btu'],light:['d','solar_light_807_400w'],prot:['a','combiner_box_10_in_1out'],cable:['b','cable_3_10']};
+
 const cnt=r=>D.products.filter(p=>p.r==r).length;
-$('#rtrk').innerHTML=D.ranges.map(r=>`<a class="rc ${RC[r.id][0]}" href="#products" data-r="${r.id}"><h3>${esc(r.name)}</h3><p>${esc(r.text)}</p><img src="img/p/${RC[r.id][1]}.webp" alt="" loading="lazy"><div class="n"><span>${cnt(r.id)} products</span><span>Explore →</span></div></a>`).join('');
+$('#rtrk').innerHTML=D.ranges.map(r=>`<a class="rc" href="#products" data-r="${r.id}"><img src="img/r/${r.id}.webp" alt="" loading="lazy"><h3>${esc(r.name)}</h3><p>${esc(r.text)}</p><div class="n"><span>${cnt(r.id)} products</span><span>Explore →</span></div></a>`).join('');
 
 /* water specs */
-const SPK={submersible:'submersible_pump_set_1_1_kw_1',solarpump:'solar_pump_1500w_3inch',pumpinv:'solar_pump_inverter_15kw'};
-$('#wsp').innerHTML=D.spots.filter(s=>SPK[s.k]).map(s=>`<div class="sp rv"><img src="img/p/${SPK[s.k]}.webp" alt="" loading="lazy"><div><h3>${esc(s.n)}</h3><p>${esc(s.d)}</p><ul>${s.f.map(f=>`<li><b>${esc(f[0])}</b> ${esc(f[1])}</li>`).join('')}</ul></div></div>`).join('');
+const SPK={submersible:1,solarpump:1,pumpinv:1};
+$('#wsp').innerHTML=D.spots.filter(s=>SPK[s.k]).map(s=>`<div class="sp rv"><img src="img/s/${s.k}.webp" alt="" loading="lazy"><div><h3>${esc(s.n)}</h3><p>${esc(s.d)}</p><ul>${s.f.map(f=>`<li><b>${esc(f[0])}</b> ${esc(f[1])}</li>`).join('')}</ul></div></div>`).join('');
+
+/* spotlight scenes: subcategory -> catalogue image */
+const SUB={'Solar panels':'panel','Lithium batteries':'battery','Deep-cycle batteries':'deepcycle','Hybrid inverters':'inverter','Off-grid inverters':'offgrid','Submersible pumps':'submersible','Solar pumps':'solarpump','Surface & drainage pumps':'surface','Pump inverters & controls':'pumpinv','Outdoor lighting':'streetlight','Indoor lighting':'indoor','Combiner boxes':'combiner','Breakers & isolators':'breakers','Meters & stabilisers':'stabiliser','Cables':'cable','Connectors & fittings':'connectors'};
+const KEYSP={controller_box:'controls',contral_panel_11kw_15hp:'controls',air_conditioner_acdc_12000btu:'ac'};
+const spotOf=p=>KEYSP[p.k]||SUB[p.s]||null;
+const SPS=Object.fromEntries(D.spots.map(s=>[s.k,s]));
+const RNm=Object.fromEntries(D.ranges.map(r=>[r.id,r.name]));
+$('#ftrk').innerHTML=D.spots.map(s=>`<button class="fc" data-k="${s.k}"><img src="img/s/${s.k}.webp" alt="" loading="lazy"><span class="pl" aria-hidden="true">+</span><div><small>${esc(RNm[s.r]||'')}</small><h3>${esc(s.n)}</h3><p><b>${esc(s.f[0][0])}</b> ${esc(s.f[0][1].toLowerCase())}</p></div></button>`).join('');
+const ft=$('#ftrk'),fstep=d=>ft.scrollBy({left:d*(ft.querySelector('.fc').offsetWidth+18)*2,behavior:'smooth'});
+$('#fp').onclick=()=>fstep(-1);$('#fn2').onclick=()=>fstep(1);
+ft.addEventListener('keydown',e=>{if(e.key=='ArrowRight')fstep(1);if(e.key=='ArrowLeft')fstep(-1)});
 
 /* products */
 const RN=Object.fromEntries(D.ranges.map(r=>[r.id,r.name]));
@@ -484,13 +517,19 @@ drawP();
 $$('.rc').forEach(a=>a.addEventListener('click',()=>{cur=a.dataset.r;$$('#chips button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.k==cur));drawP()}));
 const dlg=$('#dlg');
 $('#grid').onclick=e=>{const c=e.target.closest('.pc');if(!c)return;const p=D.products[c.dataset.i];
- dlg.querySelector('.im img').src=`img/p/${p.k}.webp`;dlg.querySelector('.im img').alt=p.n;
+ {const sk=spotOf(p),im=dlg.querySelector('.im'),mi=im.querySelector('.mi');im.classList.toggle('sc',!!sk);mi.src=sk?`img/s/${sk}.webp`:`img/p/${p.k}.webp`;mi.alt=p.n;im.querySelector('.co img').src=`img/p/${p.k}.webp`;im.querySelector('.co').style.display=''}
  dlg.querySelector('small').textContent=RN[p.r]+' · '+p.s;dlg.querySelector('h3').textContent=p.n;
  dlg.querySelector('.d').textContent=p.z.length>1?`Available in ${p.z.length} sizes. Ask us which one fits your system.`:'Ask us about price, stock and installation.';
  dlg.querySelector('.zs').innerHTML=p.z.map(z=>`<span>${esc(z)}</span>`).join('');
  dlg.querySelector('a').href=WA+encodeURIComponent(`Hello Megapower, I'd like a price for: ${p.n} (${p.z.join(', ')}).`);
  window.__ln&&__ln.stop();dlg.showModal()};
-dlg.querySelector('.x').onclick=()=>dlg.close();dlg.addEventListener('close',()=>window.__ln&&__ln.start());
+dlg.querySelector('.x').onclick=()=>dlg.close();
+ft.addEventListener('click',e=>{const c=e.target.closest('.fc');if(!c)return;const s=SPS[c.dataset.k];
+ const im=dlg.querySelector('.im');im.classList.add('sc');im.querySelector('.mi').src=`img/s/${s.k}.webp`;im.querySelector('.mi').alt=s.n;im.querySelector('.co').style.display='none';
+ dlg.querySelector('small').textContent=RNm[s.r]||'';dlg.querySelector('h3').textContent=s.n;dlg.querySelector('.d').textContent=s.d;
+ dlg.querySelector('.zs').innerHTML=s.f.map(f=>`<span><b>${esc(f[0])}</b> · ${esc(f[1])}</span>`).join('');
+ dlg.querySelector('a').href=WA+encodeURIComponent(`Hello Megapower, I'd like to know more about your ${s.n.toLowerCase()}.`);
+ window.__ln&&__ln.stop();dlg.showModal()});dlg.addEventListener('close',()=>window.__ln&&__ln.start());
 dlg.addEventListener('click',e=>{if(e.target==dlg)dlg.close()});
 
 /* packages */
