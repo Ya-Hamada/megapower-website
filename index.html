@@ -104,6 +104,7 @@ body.mo #sheet{opacity:1;pointer-events:auto}body.mo #sheet a{transform:none}
 <style>
 #say{background:var(--mist);color:var(--ink);padding:clamp(80px,12vh,140px) 0}
 #say p{font:600 clamp(26px,2.7vw,44px)/1.15 var(--hd);letter-spacing:-.035em;max-width:20em}
+#say .sun{margin:clamp(48px,7vh,80px) 0 0;border-radius:32px;overflow:hidden;height:min(60vh,560px)}#say .sun img{width:100%;height:118%;object-fit:cover;will-change:transform}
 #say .w{color:rgba(11,10,26,.16);transition:color .3s}
 #say .w.on{color:var(--ink)}
 #say .w.hl.on{color:var(--or2)}
@@ -111,6 +112,7 @@ body.mo #sheet{opacity:1;pointer-events:auto}body.mo #sheet a{transform:none}
 </style>
 <section id="say" class="lt"><div class="wrap">
 <p data-words>Every day the sun pours more energy onto Somalia than any grid could carry. *We *catch *it, *store *it *and *put *it *to *work, in homes, shops, clinics and farms, day and night.</p>
+<figure class="sun rv"><img src="img/x/sunset_city.webp" alt="Sunset over Mogadishu, with traffic streaming down a long avenue" loading="lazy"></figure>
 </div></section>
 
 <style>
@@ -180,7 +182,7 @@ body.mo #sheet{opacity:1;pointer-events:auto}body.mo #sheet a{transform:none}
 <style>
 #night{position:relative;height:min(90svh,820px);min-height:560px;overflow:hidden;display:grid;place-items:center;text-align:center;background:#000}
 #night>img{position:absolute;inset:-12% 0;width:100%;height:124%;object-fit:cover;will-change:transform}
-#night::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(5,4,13,.25),rgba(5,4,13,.85) 75%)}
+#night::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(5,4,13,.5),rgba(5,4,13,.72) 80%)}
 #night .c{position:relative;z-index:2;padding:0 20px}
 #night h2{font-size:clamp(34px,3.8vw,64px);letter-spacing:-.05em}
 #night h2 em{font-style:normal;color:var(--or)}
@@ -188,7 +190,7 @@ body.mo #sheet{opacity:1;pointer-events:auto}body.mo #sheet a{transform:none}
 #night small{position:absolute;right:20px;bottom:18px;z-index:2;font-size:13px;color:rgba(255,255,255,.5)}
 </style>
 <section id="night">
-<img src="img/u/street.webp" alt="A busy, brightly lit Mogadishu street at night" loading="lazy">
+<img src="img/x/boulevard.webp" alt="A vibrant, brightly lit Mogadishu boulevard at night" loading="lazy">
 <div class="c rv"><h2>Mogadishu doesn't stop<br>at sunset. <em>Neither should you.</em></h2>
 <p>Shops stay open, clinics stay cold, and homes stay bright. When the grid drops or the generator runs dry, stored sunlight carries on.</p></div>
 
@@ -377,8 +379,8 @@ dialog[open]{animation:dg .5s var(--ease)}
 <section id="coast">
 <div class="wrap hd"><span class="eye rv">Mogadishu, after dark</span><h2 class="big rv">A city that keeps its lights on.</h2><p class="lede rv">Along the seafront and across the city, homes, hotels, shops and clinics are switching to solar and storage, so the evening doesn't depend on the grid or a generator.</p></div>
 <div class="wrap g">
-<figure class="rv"><img src="img/u/coast_moon.webp" alt="Mogadishu's lit seafront under a full moon" loading="lazy"><figcaption>The seafront after dark</figcaption></figure>
-<figure class="rv"><img style="object-position:18% 50%" src="img/u/coast_port.webp" alt="The Mogadishu coastline and port lit up at night" loading="lazy"><figcaption>From the port to the city</figcaption></figure>
+<figure class="rv"><img src="img/x/coast_moon2.webp" alt="Mogadishu's lit seafront under a full moon" loading="lazy"><figcaption>The seafront after dark</figcaption></figure>
+<figure class="rv"><img src="img/x/coast_lights.webp" alt="The Mogadishu coastline and port lit up at night" loading="lazy"><figcaption>From the port to the city</figcaption></figure>
 </div>
 </section>
 
@@ -419,7 +421,7 @@ dialog[open]{animation:dg .5s var(--ease)}
 @media(max-width:900px){#how .g{grid-template-columns:1fr}#how .ph{position:relative;top:0;aspect-ratio:16/10}}
 </style>
 <section id="how" class="lt"><div class="wrap g">
-<div class="ph rv"><img src="img/u/installer.webp" alt="Engineer in a hard hat fixing a solar panel" loading="lazy"></div>
+<div class="ph rv"><img src="img/x/installer2.webp" alt="Megapower installer in a branded hi-vis vest fixing solar panels on a Mogadishu rooftop" loading="lazy"></div>
 <div><span class="eye rv">How we work</span><h2 class="mid rv">From survey to switch-on, one team.</h2>
 <ol id="steps">
 <li><h3>Free site survey</h3><p>An engineer visits, measures your loads, your roof and your sun, and tells you honestly what you need.</p></li>
@@ -430,6 +432,15 @@ dialog[open]{animation:dg .5s var(--ease)}
 </div></section>
 
 <style>
+#inside{background:var(--mist);color:var(--ink);padding:clamp(80px,12vh,130px) 0}
+#inside .hd{max-width:720px;margin-bottom:clamp(36px,5vh,56px)}#inside .hd .lede{margin-top:18px}
+#inside .gal{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:clamp(180px,22vw,280px);gap:16px}
+#inside figure{position:relative;margin:0;border-radius:24px;overflow:hidden;background:#ddd}
+#inside figure img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}#inside figure:hover img{transform:scale(1.04)}
+#inside figcaption{position:absolute;left:14px;bottom:14px;padding:8px 14px;border-radius:12px;background:rgba(5,4,13,.55);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);font-size:14px;color:#fff}
+#inside .a{grid-column:span 5;grid-row:span 2}#inside .b{grid-column:span 7}#inside .c{grid-column:span 7}
+#inside .d,#inside .e,#inside .f{grid-column:span 4}
+@media(max-width:800px){#inside .gal{grid-template-columns:1fr 1fr;grid-auto-rows:44vw}#inside .a{grid-column:span 2;grid-row:span 2}#inside .b,#inside .c{grid-column:span 2}#inside .d,#inside .e,#inside .f{grid-column:span 1}#inside .f{grid-column:span 2}}
 #visit{position:relative;background:var(--blk);padding:clamp(80px,12vh,130px) 0}
 #visit .g{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(30px,5vw,70px);align-items:start}
 #visit .ph{position:relative;border-radius:32px;overflow:hidden;aspect-ratio:16/11}
@@ -451,10 +462,20 @@ textarea{min-height:110px;resize:vertical}
 @media(max-width:900px){#visit .g{grid-template-columns:1fr}}
 @media(max-width:520px){.two,#visit .ci{grid-template-columns:1fr}}
 </style>
+<section id="inside" class="lt"><div class="wrap">
+<div class="hd"><span class="eye rv">Inside Megapower</span><h2 class="big rv">A real showroom. A real team.</h2><p class="lede rv">Equipment you can see and touch at Bakaaro Market, and an office where our engineers plan every system with you.</p></div>
+<div class="gal">
+<figure class="rv a"><img src="img/x/opening.webp" alt="Megapower showroom grand opening, with an orange and blue balloon arch at the entrance" loading="lazy"><figcaption>Grand opening</figcaption></figure>
+<figure class="rv b"><img src="img/x/floor.webp" alt="Shelves of inverters, pumps and control boxes on the Megapower showroom floor" loading="lazy"><figcaption>The showroom floor</figcaption></figure>
+<figure class="rv c"><img src="img/x/inverters.webp" alt="Row of hybrid inverters on display" loading="lazy"><figcaption>Inverters on display</figcaption></figure>
+<figure class="rv d"><img src="img/x/office1.webp" alt="Megapower office reception with the logo on the wall" loading="lazy"><figcaption>Our office</figcaption></figure>
+<figure class="rv e"><img src="img/x/office2.webp" alt="Project planning desk with solar project screens" loading="lazy"><figcaption>Where systems are planned</figcaption></figure>
+<figure class="rv f"><img src="img/x/office3.webp" alt="Megapower manager's office" loading="lazy"><figcaption>Management office</figcaption></figure>
+</div></div></section>
 <section id="visit"><div class="wrap g">
 <div><span class="eye rv">Visit or message us</span><h2 class="big rv">See it working.<br>Then decide.</h2>
 <p class="lede rv" style="margin-top:22px">Walk the showroom, talk to an engineer and see the equipment side by side before you buy.</p>
-<div class="ph rv" style="margin-top:40px"><img src="img/pj/showroom.webp" alt="Megapower showroom at Bakaaro Market" loading="lazy"><div><b>Bakaaro Market showroom</b><span>Howlwadaag Street, Mogadishu</span></div></div>
+<div class="ph rv" style="margin-top:40px"><img src="img/x/showroom2.webp" alt="Inside the bright Megapower showroom at Bakaaro Market" loading="lazy"><div><b>Bakaaro Market showroom</b><span>Howlwadaag Street, Mogadishu</span></div></div>
 <div class="ci rv"><div><b>Phone and WhatsApp</b><span>+252 614 295 050</span></div><div><b>Email</b><span>info@megapower.so</span></div><div><b>Showroom</b><span>Bakaaro Market, Mogadishu</span></div></div>
 </div>
 <form id="qf" class="rv" novalidate>
@@ -617,6 +638,7 @@ if(window.gsap&&window.ScrollTrigger&&!RM){
  });
  gsap.from('#panel .zs span',{opacity:0,y:20,stagger:.06,duration:.6,ease:'power2.out',scrollTrigger:{trigger:'#panel .zs',start:'top 85%'}});
  mm.add('(max-width:900px)',()=>{gsap.fromTo('#night>img',{yPercent:-8},{yPercent:8,ease:'none',scrollTrigger:{trigger:'#night',start:'top bottom',end:'bottom top',scrub:true}});gsap.fromTo('#panel .ph img',{scale:1.35},{scale:1,ease:'none',scrollTrigger:{trigger:'#panel .ph',start:'top bottom',end:'bottom bottom',scrub:true}})});
+ $$('#say .sun img').forEach(im=>gsap.fromTo(im,{yPercent:-12},{yPercent:0,ease:'none',scrollTrigger:{trigger:im.parentNode,start:'top bottom',end:'bottom top',scrub:true}}));
  $$('#coast img').forEach((im,i)=>gsap.fromTo(im,{yPercent:-12},{yPercent:0,ease:'none',scrollTrigger:{trigger:im.parentNode,start:'top bottom',end:'bottom top',scrub:true}}));
  /* parallax */
  gsap.fromTo('#water .ph img',{yPercent:-10},{yPercent:0,ease:'none',scrollTrigger:{trigger:'#water',start:'top bottom',end:'bottom top',scrub:true}});
