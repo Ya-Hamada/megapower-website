@@ -1,4 +1,7 @@
-name: Deploy to hosting
+name: Deploy to megapower.so
+
+# Every push to main uploads the changed files to public_html on the JTech hosting.
+# Needs one repository secret: FTP_PASSWORD. FTP must be unlocked in the JTech panel.
 
 on:
   push:
@@ -9,20 +12,20 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     env:
-      FTP_SERVER: ${{ secrets.FTP_SERVER }}
+      FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
     steps:
       - uses: actions/checkout@v4
-      - name: Skip until FTP details are added
-        if: env.FTP_SERVER == ''
-        run: echo "Add FTP_SERVER, FTP_USERNAME, FTP_PASSWORD (and optionally FTP_DIR) as repository secrets to enable deploys."
+      - name: Skip until the FTP password is added
+        if: env.FTP_PASSWORD == ''
+        run: echo "Add FTP_PASSWORD as a repository secret to turn on deploys."
       - name: Upload changed files by FTP
-        if: env.FTP_SERVER != ''
+        if: env.FTP_PASSWORD != ''
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
-          server: ${{ secrets.FTP_SERVER }}
-          username: ${{ secrets.FTP_USERNAME }}
+          server: ftp.megapower.so
+          username: megapower.so
           password: ${{ secrets.FTP_PASSWORD }}
-          server-dir: ${{ secrets.FTP_DIR || 'public_html/' }}
+          server-dir: public_html/
           exclude: |
             **/.git*
             **/.git*/**
