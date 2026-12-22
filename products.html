@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop products · Megapower Energy Solutions</title>
+<meta name="claude:search" content="Product shop page for Megapower Energy Solutions, a solar, battery and water pumping supplier in Mogadishu. Visitors browse around fifty products by range and category, search, pick a size and quantity, add items to a cart and send the whole list as a quote request on WhatsApp. Dark navy header with a clean white product grid, a slide-out cart drawer and product detail pop-ups with catalogue photography.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--nv:#191272;--blk:#05040d;--or:#FCA02D;--or2:#ff7a1a;--mist:#f5f5f7;--ink:#0b0a1a;--soft:#6e6e80;--line:rgba(11,10,26,.1);--hd:"Inter Tight",Inter,system-ui,sans-serif;--ease:cubic-bezier(.2,.7,.1,1);--wa:#1faa59}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:140px;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:400 16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:var(--hd);margin:0;font-weight:700;letter-spacing:-.03em;line-height:1.05}p{margin:0}
+button{font:inherit;color:inherit}
+.wrap{width:min(1180px,100% - 48px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:0 22px;border-radius:999px;font:600 15px Inter,sans-serif;border:0;cursor:pointer;transition:transform .3s var(--ease),background .25s,box-shadow .3s}
+.btn:active{transform:scale(.97)}
+.btn.or{background:var(--or);color:#160d00}.btn.or:hover{background:#ffb44d}
+.btn.dk{background:var(--ink);color:#fff}.btn.dk:hover{background:#25233d}
+.btn.wa{background:var(--wa);color:#fff}.btn.wa:hover{background:#18934c}
+.btn.gh{background:var(--mist);color:var(--ink)}.btn.gh:hover{background:#e9e9f0}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+#nav{position:sticky;top:0;z-index:50;height:60px;background:rgba(8,6,24,.92);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);color:#fff}
+#nav .wrap{height:100%;display:flex;align-items:center;gap:28px}
+#nav .logo img{height:26px;width:auto}
+#nav nav{display:flex;gap:26px;margin-left:auto;font-size:14px;color:rgba(255,255,255,.8)}
+#nav nav a{padding:10px 0}#nav nav a:hover,#nav nav a[aria-current]{color:#fff}
+#cartB{position:relative;display:inline-flex;align-items:center;gap:8px;min-height:38px;padding:0 16px;border-radius:999px;border:0;background:var(--or);color:#160d00;font-weight:600;font-size:14px;cursor:pointer}
+#cartB svg{width:18px;height:18px}
+#cartB b{min-width:20px;height:20px;border-radius:10px;background:#160d00;color:#fff;font-size:12px;display:inline-grid;place-items:center;padding:0 6px}
+#cartB.bump{animation:bump .5s var(--ease)}
+@keyframes bump{40%{transform:scale(1.12)}}
+@media(max-width:800px){#nav nav{display:none}#cartB{margin-left:auto}}
+</style>
+<header id="nav"><div class="wrap">
+<a class="logo" href="index.html" aria-label="Megapower home"><img src="img/logo-rev.svg" alt="Megapower Energy Solutions"></a>
+<nav aria-label="Main"><a href="index.html">Home</a><a href="index.html#storage">Storage</a><a href="index.html#water">Water</a><a href="products.html" aria-current="page">Shop</a><a href="index.html#packages">Packages</a><a href="index.html#visit">Visit</a></nav>
+<button id="cartB" aria-label="Open cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/><circle cx="10" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg>Cart <b id="cartN">0</b></button>
+</div></header>
+
+<style>
+#hero{position:relative;background:var(--blk);color:#fff;overflow:hidden;padding:clamp(56px,8vh,90px) 0 clamp(48px,6vh,70px)}
+#hero::before{content:"";position:absolute;inset:0;background:url(img/r/solar.webp) right 20% center/cover no-repeat;opacity:.38;mask-image:linear-gradient(90deg,transparent 30%,#000 75%);-webkit-mask-image:linear-gradient(90deg,transparent 30%,#000 75%)}
+#hero .wrap{position:relative}
+#hero small{color:var(--or);font-weight:600;font-size:14px}
+#hero h1{font-size:clamp(34px,3.6vw,56px);margin:10px 0 14px;max-width:12em}
+#hero p{max-width:36em;color:rgba(255,255,255,.72);font-size:clamp(16px,1.1vw,18px)}
+#hero ol{list-style:none;display:flex;flex-wrap:wrap;gap:10px 28px;margin:28px 0 0;padding:0;font-size:14px;color:rgba(255,255,255,.75)}
+#hero li{display:flex;align-items:center;gap:10px}
+#hero li span{width:26px;height:26px;border-radius:50%;background:rgba(252,160,45,.16);color:var(--or);display:grid;place-items:center;font-weight:700;font-size:13px}
+</style>
+<section id="hero"><div class="wrap">
+<small>Shop</small>
+<h1>Build your list. Send it on WhatsApp.</h1>
+<p>Pick the products and sizes you need, add them to your cart and send the whole list to our sales team in one message. We reply with prices, stock and delivery.</p>
+<ol><li><span>1</span>Choose products and sizes</li><li><span>2</span>Review your cart</li><li><span>3</span>Send it on WhatsApp for a quote</li></ol>
+</div></section>
+
+<style>
+#bar{position:sticky;top:60px;z-index:40;background:rgba(255,255,255,.9);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
+#bar .wrap{display:flex;gap:12px;align-items:center;padding:12px 0}
+#tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;flex:1}
+#tabs::-webkit-scrollbar{display:none}
+#tabs button{flex:none;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:14px;font-weight:500;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+#tabs button span{color:var(--soft);font-weight:400;margin-left:4px}
+#tabs button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+#tabs button[aria-pressed=true] span{color:rgba(255,255,255,.6)}
+#q{width:230px;min-height:42px;border-radius:999px;border:1px solid var(--line);background:var(--mist);padding:0 16px 0 40px;font:16px Inter,sans-serif;color:var(--ink);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236e6e80' stroke-width='2'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-4-4'/%3E%3C/svg%3E");background-repeat:no-repeat;background-size:18px;background-position:14px 50%}
+@media(max-width:800px){#bar .wrap{flex-direction:column;align-items:stretch}#q{width:100%}}
+</style>
+<div id="bar"><div class="wrap"><div id="tabs" role="group" aria-label="Filter by range"></div><input id="q" type="search" placeholder="Search products or sizes" aria-label="Search products"></div></div>
+
+<style>
+#shop{padding:34px 0 120px;background:#fff}
+#shop .g{display:grid;grid-template-columns:220px minmax(0,1fr);gap:36px;align-items:start}
+#side{position:sticky;top:140px;display:grid;gap:2px}
+#side h4{font:600 13px Inter,sans-serif;letter-spacing:0;color:var(--soft);margin:0 0 8px 12px}
+#side button{display:flex;justify-content:space-between;gap:10px;text-align:left;border:0;background:none;padding:9px 12px;border-radius:12px;font-size:14px;cursor:pointer;color:var(--ink)}
+#side button span{color:var(--soft)}
+#side button:hover{background:var(--mist)}
+#side button[aria-pressed=true]{background:var(--mist);font-weight:600}
+#meta{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px;font-size:14px;color:var(--soft)}
+#meta b{color:var(--ink)}
+#clr{border:0;background:none;color:var(--nv);font-weight:600;cursor:pointer;padding:6px 0}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{position:relative;display:flex;flex-direction:column;border-radius:24px;background:var(--mist);padding:16px 18px 18px;transition:box-shadow .4s var(--ease),background .3s,transform .4s var(--ease)}
+.card:hover{background:#fff;box-shadow:0 24px 50px -28px rgba(11,10,26,.35);transform:translateY(-3px)}
+.card .im{height:170px;display:flex;align-items:center;justify-content:center;border:0;background:none;padding:0;cursor:zoom-in;margin-bottom:12px}
+.card .im img{max-height:150px;max-width:86%;width:auto;object-fit:contain;transition:transform .6s var(--ease)}
+.card:hover .im img{transform:scale(1.06)}
+.card small{font-size:12px;color:var(--soft)}
+.card h3{font-size:18px;letter-spacing:-.015em;line-height:1.2;margin:3px 0 12px}
+.card h3 button{border:0;background:none;padding:0;font:inherit;letter-spacing:inherit;text-align:left;cursor:pointer}
+.zs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.zs button{min-height:32px;padding:0 11px;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:13px;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.zs button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:#fff}
+.buy{margin-top:auto;display:flex;gap:8px;align-items:center}
+.qty{display:flex;align-items:center;border:1px solid var(--line);border-radius:999px;background:#fff;height:42px}
+.qty button{width:36px;height:40px;border:0;background:none;font-size:18px;cursor:pointer;border-radius:999px}
+.qty input{width:34px;border:0;text-align:center;font:600 15px Inter,sans-serif;background:none;color:var(--ink);-moz-appearance:textfield}
+.qty input::-webkit-inner-spin-button{appearance:none}
+.add{flex:1;min-height:42px;padding:0 14px;font-size:14px}
+.add.done{background:var(--wa)}
+#none{display:none;padding:70px 0;text-align:center;color:var(--soft)}
+@media(max-width:900px){#shop .g{grid-template-columns:1fr}#side{display:none}}
+@media(max-width:560px){#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card{padding:12px;border-radius:18px}.card .im{height:110px}.card .im img{max-height:96px}.card h3{font-size:15px}.buy{flex-direction:column;align-items:stretch}.qty{justify-content:space-between}}
+</style>
+<main id="shop"><div class="wrap g">
+<aside id="side" aria-label="Categories"></aside>
+<div><div id="meta"><span id="cnt"></span><button id="clr" hidden>Clear filters</button></div><div id="grid"></div><p id="none">Nothing matches that. Try a size like “5 kW” or a word like “pump”.</p></div>
+</div></main>
+
+<style>
+#help{background:var(--mist);padding:70px 0}
+#help .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
+#help h2{font-size:clamp(26px,2.4vw,38px);max-width:16em}
+#help p{color:var(--soft);margin-top:8px;max-width:34em}
+footer{background:var(--blk);color:rgba(255,255,255,.6);font-size:14px;padding:34px 0}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+</style>
+<section id="help"><div class="wrap"><div><h2>Not sure what you need?</h2><p>Tell us what you want to power and an engineer will size the system for you, free of charge.</p></div><a class="btn dk" href="index.html#visit">Book a free survey</a></div></section>
+<footer><div class="wrap"><span>© 2026 Megapower Energy Solutions · Bakaaro Market, Mogadishu</span><span>+252 614 295 050 · info@megapower.so</span></div></footer>
+
+<style>
+#fab{position:fixed;left:16px;right:16px;bottom:16px;z-index:45;display:none;justify-content:space-between;align-items:center;min-height:56px;padding:0 20px;border-radius:18px;border:0;background:var(--ink);color:#fff;font-weight:600;box-shadow:0 20px 40px -16px rgba(0,0,0,.5);cursor:pointer;transform:translateY(130%);transition:transform .5s var(--ease)}
+#fab.on{transform:none}
+@media(max-width:800px){#fab{display:flex}}
+#scrim{position:fixed;inset:0;z-index:60;background:rgba(5,4,13,.5);backdrop-filter:blur(4px);opacity:0;pointer-events:none;transition:opacity .35s}
+#drawer{position:fixed;top:0;right:0;bottom:0;z-index:61;width:min(440px,100%);background:#fff;display:flex;flex-direction:column;transform:translateX(100%);transition:transform .5s var(--ease);box-shadow:-30px 0 80px -30px rgba(0,0,0,.4)}
+body.cart #scrim{opacity:1;pointer-events:auto}body.cart #drawer{transform:none}
+#drawer header{display:flex;justify-content:space-between;align-items:center;padding:20px 22px;border-bottom:1px solid var(--line)}
+#drawer header h2{font-size:24px}
+.x{width:42px;height:42px;border-radius:50%;border:0;background:var(--mist);font-size:22px;cursor:pointer}
+#lines{flex:1;overflow-y:auto;padding:6px 22px;overscroll-behavior:contain}
+.ln{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.ln img{width:64px;height:64px;object-fit:contain;background:var(--mist);border-radius:14px;padding:6px}
+.ln b{display:block;font-size:15px;line-height:1.25}
+.ln small{color:var(--soft);font-size:13px}
+.ln .qty{height:36px}.ln .qty button{width:30px;height:34px}.ln .qty input{width:28px;font-size:14px}
+.ln .rm{border:0;background:none;color:var(--soft);font-size:13px;cursor:pointer;padding:4px 0;margin-top:4px;text-decoration:underline}
+#empty{padding:60px 10px;text-align:center;color:var(--soft)}
+#empty b{display:block;font:700 20px var(--hd);color:var(--ink);margin-bottom:6px}
+#co{border-top:1px solid var(--line);padding:16px 22px 22px;display:grid;gap:10px;background:#fff}
+#co .sum{display:flex;justify-content:space-between;font-size:14px;color:var(--soft)}
+#co .sum b{color:var(--ink)}
+#co .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#co input,#co textarea{width:100%;font:16px Inter,sans-serif;color:var(--ink);background:var(--mist);border:1px solid transparent;border-radius:12px;padding:10px 12px;min-height:44px}
+#co input:focus,#co textarea:focus{outline:none;border-color:var(--or);background:#fff}
+#co textarea{min-height:60px;resize:vertical}
+#co label{font-size:12px;font-weight:600;color:var(--soft);display:grid;gap:4px}
+#co .note{font-size:12px;color:var(--soft)}
+#co .acts{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+#msg{font-size:13px;color:var(--soft)}#msg a{color:var(--wa);font-weight:600;text-decoration:underline}
+</style>
+<button id="fab" aria-label="Open cart"><span>View cart</span><span id="fabN">0 items</span></button>
+<div id="scrim"></div>
+<aside id="drawer" aria-label="Cart" aria-hidden="true">
+<header><h2>Your cart</h2><button class="x" id="cx" aria-label="Close cart">×</button></header>
+<div id="lines"></div>
+<form id="co" novalidate>
+<div class="sum"><span>Items</span><b id="tot">0</b></div>
+<div class="two"><label>Name<input id="co-n" autocomplete="name"></label><label>Phone<input id="co-p" type="tel" autocomplete="tel"></label></div>
+<label>District or delivery area<input id="co-d" placeholder="e.g. Hodan"></label>
+<label>Notes<textarea id="co-m" placeholder="Anything we should know, e.g. installation needed"></textarea></label>
+<p class="note">Prices, stock and delivery are confirmed by our team on WhatsApp.</p>
+<div class="acts"><button class="btn wa" type="submit"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>Send on WhatsApp</button><button class="btn gh" type="button" id="cp">Copy list</button></div>
+<p id="msg" aria-live="polite"></p>
+</form>
+</aside>
+
+<style>
+dialog{border:0;padding:0;border-radius:28px;width:min(900px,100% - 24px);max-height:min(90svh,720px);background:#fff;color:var(--ink);box-shadow:0 60px 120px -40px rgba(0,0,0,.6)}
+dialog::backdrop{background:rgba(5,4,13,.55);backdrop-filter:blur(6px)}
+dialog[open]{animation:dg .45s var(--ease)}
+@keyframes dg{from{opacity:0;transform:translateY(24px) scale(.98)}}
+#dlg .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}
+#dlg .pic{position:relative;min-height:420px;background:var(--mist);overflow:hidden}
+#dlg .pic>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#dlg .pic.co>img{object-fit:contain;padding:40px}
+#dlg .thumb{position:absolute;right:14px;bottom:14px;width:92px;height:92px;border-radius:18px;background:rgba(255,255,255,.94);padding:8px}
+#dlg .thumb img{width:100%;height:100%;object-fit:contain}
+#dlg .pic.co .thumb{display:none}
+#dlg .tx{padding:34px 30px;display:flex;flex-direction:column;gap:12px}
+#dlg small{color:var(--soft);font-size:13px}
+#dlg h3{font-size:clamp(24px,2.2vw,32px)}
+#dlg .d{color:var(--soft);font-size:15px}
+#dlg ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:14px}
+#dlg li b{color:var(--or2)}
+#dlg .buy{margin-top:auto}
+#dlg .x{position:absolute;right:12px;top:12px;background:#fff;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+@media(max-width:700px){#dlg .in{grid-template-columns:1fr}#dlg .pic{min-height:240px}#dlg .tx{padding:22px 20px}}
+</style>
+<dialog id="dlg" aria-label="Product details"><div class="in"><div class="pic"><img class="mi" alt=""><div class="thumb"><img alt=""></div></div><div class="tx"><small></small><h3></h3><p class="d"></p><ul></ul><div class="zs"></div><div class="buy"><div class="qty"><button type="button" data-d="-1" aria-label="Less">−</button><input id="dq" inputmode="numeric" value="1" aria-label="Quantity"><button type="button" data-d="1" aria-label="More">+</button></div><button class="btn dk add" id="dadd">Add to cart</button></div></div></div><button class="x" aria-label="Close">×</button></dialog>
+
+<style>
+#toast{position:fixed;left:50%;bottom:28px;z-index:70;transform:translate(-50%,calc(100% + 140px));visibility:hidden;background:var(--ink);color:#fff;padding:12px 18px;border-radius:14px;font-size:14px;display:flex;gap:14px;align-items:center;box-shadow:0 20px 40px -16px rgba(0,0,0,.5);transition:transform .45s var(--ease)}
+#toast.on{transform:translate(-50%,0);visibility:visible}
+#toast{transition:transform .45s var(--ease),visibility 0s .45s}#toast.on{transition:transform .45s var(--ease)}
+#toast button{border:0;background:none;color:var(--or);font-weight:600;cursor:pointer;padding:4px 0}
+@media(max-width:800px){#toast{bottom:86px}}
+</style>
+<div id="toast" role="status"><span id="tmsg"></span><button id="tview">View cart</button></div>
+
+<script id="data" type="application/json">{"spots":[{"k":"panel","r":"solar","n":"Mono solar panels","d":"The heart of every system. Our panels range from 275 W to 640 W, so we can match the array to your roof, your loads and your budget.","f":[["275–640 W","Nine output sizes"],["Mono","Monocrystalline cells"],["Roof or ground","Mounting options"]]},{"k":"battery","r":"solar","n":"Lithium battery storage","d":"Keep the lights, fans and fridge running after sunset. Wall-mounted and rack lithium batteries pair with our hybrid inverters.","f":[["10.2 kWh","Wall-mounted unit"],["16 kWh","Rack module"],["No upkeep","No topping up"]]},{"k":"deepcycle","r":"solar","n":"12 V deep-cycle batteries","d":"Dependable lead-acid and gel batteries for off-grid systems and backup, wired in banks to suit any inverter voltage.","f":[["12 V","Battery voltage"],["200–250 Ah","Capacity range"],["Gel option","Sealed type"]]},{"k":"inverter","r":"solar","n":"Deye hybrid inverters","d":"One box that manages your panels, batteries and grid supply. Deye hybrids come in sizes for a single home up to a factory floor.","f":[["5–80 kW","Power range"],["Hybrid","Solar, battery and grid"],["1 or 3 phase","Single and three-phase"]]},{"k":"offgrid","r":"solar","n":"Off-grid inverters","d":"Simple, robust inverters for sites without grid power, from a single room to a full home.","f":[["1.2–6.5 kW","Power range"],["24 V & 48 V","Battery banks"],["MUST & SYP","Ranges"]]},{"k":"submersible","r":"water","n":"Submersible borehole pumps","d":"Water for villages, herds and farms, driven by the sun. Pair any of our borehole pumps with a solar pump inverter and pay nothing for fuel.","f":[["2.2–15 kW","Pump sizes"],["Solar ready","With a pump inverter"],["Borehole","Deep-well supply"]]},{"k":"solarpump","r":"water","n":"Solar pumps","d":"Pumps built to run directly from solar panels. No battery, no generator and no fuel bills.","f":[["1.1–2.2 kW","DC pumps"],["No battery","Runs from panels"],["AC/DC","Hybrid option"]]},{"k":"surface","r":"water","n":"Surface & transfer pumps","d":"From farm irrigation to building water pressure, our surface pumps move water where you need it.","f":[["5.5 kW","Irrigation pump"],["550–900 W","Drainage pumps"],["Grid or solar","With a pump inverter"]]},{"k":"pumpinv","r":"water","n":"Solar pump inverters","d":"The simplest way to cut diesel costs. Fit a pump inverter, add panels, and your existing pump runs on sunlight.","f":[["4–30 kW","Drive sizes"],["Dry-run","Pump protection"],["No fuel","Runs on solar"]]},{"k":"controls","r":"water","n":"Pump controls","d":"Starters and panels that switch, protect and monitor pumps on grid or generator power.","f":[["7.5–20 HP","Controller boxes"],["1.5–11 kW","Control panels"],["Overload","Protection"]]},{"k":"ac","r":"appl","n":"Solar air conditioner","d":"Cool rooms through the hottest part of the day, when the sun is strongest and your panels produce the most.","f":[["12,000 BTU","Cooling capacity"],["AC/DC","Solar and grid"],["Day & night","With battery storage"]]},{"k":"streetlight","r":"light","n":"Solar street lights","d":"Safer roads and compounds without a grid connection. Each light charges by day and switches on at dusk.","f":[["80–500 W","Light output"],["8 m pole","Pole option"],["Dusk to dawn","Automatic"]]},{"k":"indoor","r":"light","n":"Indoor & decorative LED","d":"Low-energy LED lighting for homes, offices and reception areas, from simple downlights to sculpted pendants.","f":[["18–30 W","LED fittings"],["Pendants","Decorative range"],["LED","Low energy"]]},{"k":"combiner","r":"prot","n":"PV combiner boxes","d":"Join panel strings safely, with fuses and surge protection in one weatherproof box.","f":[["1–10 in","String inputs"],["Fused","String protection"],["Homes to farms","System sizes"]]},{"k":"breakers","r":"prot","n":"DC breakers & isolators","d":"Rated for solar DC voltages, to switch and protect each part of the system.","f":[["Up to 1000 V","DC rated"],["32–125 A","Current range"],["2P & 4P","Pole options"]]},{"k":"stabiliser","r":"prot","n":"Metering & stabilisers","d":"Measure what your system delivers, and shield equipment from an unsteady supply.","f":[["20–50 kVA","Stabilisers"],["CT 630 A","Meter"],["3-phase","Option"]]},{"k":"cable","r":"cable","n":"Solar & pump cables","d":"Cable sized to carry solar and pump power safely over long runs.","f":[["4–16 mm²","Cable sizes"],["Twin & 3-core","Types"],["UV-resistant","Solar cable"]]},{"k":"connectors","r":"cable","n":"Connectors & fittings","d":"The small parts that make a clean, lasting installation.","f":[["MC4","Panel connectors"],["Y-branch","MC5 connectors"],["Ties & tape","Finishing"]]}],"ranges":[{"id":"solar","name":"Solar & storage","text":"Panels, batteries and inverters for homes, businesses and farms."},{"id":"water","name":"Water pumping","text":"Borehole, solar, surface and drainage pumps, with the drives that run them from the sun."},{"id":"appl","name":"Solar appliances","text":"Cooling and comfort that run straight from solar power."},{"id":"light","name":"Solar & LED lighting","text":"Street lights, floodlights and indoor LED fittings."},{"id":"prot","name":"Protection & distribution","text":"Combiner boxes, breakers, isolators, meters and stabilisers."},{"id":"cable","name":"Cables & fittings","text":"Solar and pump cable, connectors, pipes and finishing parts."}],"products":[{"r":"solar","s":"Solar panels","k":"solar_620_w","n":"Mono solar panels","z":["275 W","340 W","380 W","450 W","545 W","550 W","600 W","620 W","640 W"]},{"r":"solar","s":"Lithium batteries","k":"battery_lithium_10_2_kwh","n":"Wall-mounted lithium battery","z":["10.2 kWh"]},{"r":"solar","s":"Lithium batteries","k":"battery_lithium_10_2_kwh_low_voltage","n":"Rack lithium battery","z":["SE-F 16 kWh"]},{"r":"solar","s":"Deep-cycle batteries","k":"battery_120v_200ah","n":"12 V deep-cycle batteries","z":["12 V 200 Ah","12 V 250 Ah","Gel 12 V 200 Ah"]},{"r":"solar","s":"Hybrid inverters","k":"inverter_deye_5kw_lv","n":"Deye hybrid, low voltage","z":["5 kW","6 kW"]},{"r":"solar","s":"Hybrid inverters","k":"inverter_deye_12kw_lv","n":"Deye hybrid & commercial","z":["12 kW LV","16 kW LV","10 kW 3-phase","60 kW on-grid","80 kW HV"]},{"r":"solar","s":"Off-grid inverters","k":"inverter_must_5200w_48v","n":"MUST off-grid inverter","z":["1.2 kW 24 V","3.2 kW 24 V","5.2 kW 48 V"]},{"r":"solar","s":"Off-grid inverters","k":"inverter_must_6200w_48v","n":"MUST off-grid inverter, tower","z":["6.2 kW 48 V"]},{"r":"solar","s":"Off-grid inverters","k":"inverter_syp_4_0kw_24v","n":"SYP off-grid inverter","z":["4.0 kW 24 V","6.5 kW 48 V"]},{"r":"water","s":"Submersible pumps","k":"submersibl_pump","n":"Submersible borehole pumps","z":["2.2 kW","5.5 kW","7.5 kW","11 kW","15 kW","36 V solar set"]},{"r":"water","s":"Submersible pumps","k":"submersible_pump_set_1_1_kw_1","n":"Submersible pump sets","z":["1.1 kW","2.2 kW","4 kW","5.5 kW"]},{"r":"water","s":"Solar pumps","k":"solar_dc_pump_1_1kw","n":"Solar DC pumps","z":["1.1 kW","1.5 kW","2.2 kW"]},{"r":"water","s":"Solar pumps","k":"solar_pump_1500w_3inch","n":"Solar pump, 3-inch","z":["1500 W"]},{"r":"water","s":"Solar pumps","k":"solar_pump_ac_dc_4f_280_2200_h","n":"Solar pump AC/DC, 4-inch","z":["2200 W"]},{"r":"water","s":"Surface & drainage pumps","k":"surface_pump_5_5_kw","n":"Surface pump","z":["5.5 kW"]},{"r":"water","s":"Surface & drainage pumps","k":"water_pump_1_5hp","n":"Water pump","z":["1 HP"]},{"r":"water","s":"Surface & drainage pumps","k":"plastic_drainage_pump_550w","n":"Drainage pump, plastic","z":["550 W","900 W"]},{"r":"water","s":"Surface & drainage pumps","k":"stainless_steel_drainage_pump_5","n":"Drainage pump, stainless steel","z":["Model 5","Model 9"]},{"r":"water","s":"Pump inverters & controls","k":"solar_pump_inverter_15kw","n":"Solar pump inverters","z":["5.5 kW","15 kW","18.5 kW","22 kW","30 kW"]},{"r":"water","s":"Pump inverters & controls","k":"pump_inverter_4_kw_220v","n":"VEIKONG pump inverters","z":["4 kW","5.5 kW"]},{"r":"water","s":"Pump inverters & controls","k":"pump_inverter_4_kw_220v_b","n":"VEIKONG pump inverters, large","z":["22 kW","30 kW"]},{"r":"water","s":"Pump inverters & controls","k":"controller_box","n":"Pump controller boxes","z":["7.5 HP","10 HP","15 HP","20 HP"]},{"r":"water","s":"Pump inverters & controls","k":"contral_panel_11kw_15hp","n":"Pump control panels","z":["1.5 kW","2.2 kW","11 kW / 15 HP"]},{"r":"appl","s":"Solar appliances","k":"air_conditioner_acdc_12000btu","n":"Solar air conditioner AC/DC","z":["12,000 BTU"]},{"r":"appl","s":"Solar appliances","k":"solar_freezer_bd_158dc","n":"Solar DC chest freezers","z":["BD-158DC","BD-258DC"]},{"r":"appl","s":"Solar appliances","k":"lm_118","n":"Solar standing fan","z":["LM-118"]},{"r":"light","s":"Outdoor lighting","k":"solar_light_500w","n":"Solar street lights","z":["80 W","100 W, 8 m pole","500 W"]},{"r":"light","s":"Outdoor lighting","k":"solar_light_807_400w","n":"Solar floodlight 807","z":["400 W"]},{"r":"light","s":"Outdoor lighting","k":"solar_light_809_400w","n":"Solar floodlight 809","z":["400 W"]},{"r":"light","s":"Indoor lighting","k":"nal_darbi","n":"LED wall light","z":["18 W","24 W"]},{"r":"light","s":"Indoor lighting","k":"nal_jibsi","n":"LED ceiling downlight","z":["18 W","30 W"]},{"r":"light","s":"Indoor lighting","k":"nalal_sharaxaad_1","n":"Pendant light, ring","z":["Decorative LED"]},{"r":"light","s":"Indoor lighting","k":"nalal_sharaxaad_2","n":"Pendant light, linear","z":["Decorative LED"]},{"r":"light","s":"Indoor lighting","k":"nalal_sharaxaad_3","n":"Pendant light, wave","z":["Decorative LED"]},{"r":"prot","s":"Combiner boxes","k":"combiner_box_1in_1out","n":"PV combiner boxes","z":["1 in","2 in","4 in","5 in"]},{"r":"prot","s":"Combiner boxes","k":"combiner_box_10_in_1out","n":"PV combiner boxes, large","z":["6 in","8 in","10 in"]},{"r":"prot","s":"Breakers & isolators","k":"xl7_63a_4p_1000v_dc_mcb","n":"XL7 DC MCB","z":["63 A 2P","63 A 4P","1000 V"]},{"r":"prot","s":"Breakers & isolators","k":"xnc_125_a_1000v_2p_4p_dc_mcb","n":"XNC DC MCB","z":["125 A 2P/4P","1000 V"]},{"r":"prot","s":"Breakers & isolators","k":"xm1_125pv_2pv_4pv_125a_550v_dc_mccb","n":"XM1 DC MCCB","z":["125 A 2P 550 V","125 A 4P 1000 V"]},{"r":"prot","s":"Breakers & isolators","k":"wsiso_32a_1000v_4p_dc_isolater","n":"WSISO DC isolator","z":["32 A 4P","1000 V"]},{"r":"prot","s":"Meters & stabilisers","k":"sdw_ct630a","n":"SDW CT630A meter","z":["CT 630 A"]},{"r":"prot","s":"Meters & stabilisers","k":"svc_20k_stabilizer","n":"SVC voltage stabilisers","z":["20 kVA","30 kVA","50 kVA 3-phase"]},{"r":"cable","s":"Cables","k":"cable_2_4_solar","n":"Solar cable, twin","z":["2 × 4 mm²"]},{"r":"cable","s":"Cables","k":"cable_4mm2","n":"Solar cable, single core","z":["4 mm²","6 mm²"]},{"r":"cable","s":"Cables","k":"cable_3_10","n":"3-core pump cable","z":["3 × 6 mm²","3 × 10 mm²","3 × 16 mm²"]},{"r":"cable","s":"Connectors & fittings","k":"mc4_connector","n":"MC4 connectors","z":["MC4 pair"]},{"r":"cable","s":"Connectors & fittings","k":"mc5_connector","n":"MC5 branch connectors","z":["Y-branch"]},{"r":"cable","s":"Connectors & fittings","k":"tubo_upvc_2_5_inch","n":"uPVC pipes","z":["2.5 inch","3 inch"]},{"r":"cable","s":"Connectors & fittings","k":"cable_tie","n":"Cable ties","z":["7.6 × 400","7.6 × 500"]},{"r":"cable","s":"Connectors & fittings","k":"koolo_red_black","n":"Insulation tape","z":["Red","Black"]}]}</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent);
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const WA='https://wa.me/252614295050?text=';
+const RN=Object.fromEntries(D.ranges.map(r=>[r.id,r.name]));
+const SUB={'Solar panels':'panel','Lithium batteries':'battery','Deep-cycle batteries':'deepcycle','Hybrid inverters':'inverter','Off-grid inverters':'offgrid','Submersible pumps':'submersible','Solar pumps':'solarpump','Surface & drainage pumps':'surface','Pump inverters & controls':'pumpinv','Outdoor lighting':'streetlight','Indoor lighting':'indoor','Combiner boxes':'combiner','Breakers & isolators':'breakers','Meters & stabilisers':'stabiliser','Cables':'cable','Connectors & fittings':'connectors'};
+const KEYSP={controller_box:'controls',contral_panel_11kw_15hp:'controls',air_conditioner_acdc_12000btu:'ac'};
+const SPS=Object.fromEntries(D.spots.map(s=>[s.k,s]));
+const spotOf=p=>KEYSP[p.k]||SUB[p.s]||null;
+const P=D.products.map((p,i)=>({...p,i}));
+
+/* cart state: [{k,z,q}] kept in this browser */
+let cart=[];
+try{cart=JSON.parse(localStorage.getItem('mpCart')||'[]').filter(l=>P.some(p=>p.k==l.k))}catch(e){cart=[]}
+const save=()=>{try{localStorage.setItem('mpCart',JSON.stringify(cart))}catch(e){}};
+const byK=k=>P.find(p=>p.k==k);
+const count=()=>cart.reduce((a,l)=>a+l.q,0);
+const clampQ=v=>Math.max(1,Math.min(999,parseInt(v)||1));
+function addLine(k,z,q){const l=cart.find(l=>l.k==k&&l.z==z);if(l)l.q=clampQ(l.q+q);else cart.push({k,z,q:clampQ(q)});save();drawCart();
+ const b=$('#cartB');b.classList.remove('bump');void b.offsetWidth;b.classList.add('bump');toast(`Added ${byK(k).n}${z?' · '+z:''}`)}
+let tt;function toast(t){$('#tmsg').textContent=t;$('#toast').classList.add('on');clearTimeout(tt);tt=setTimeout(()=>$('#toast').classList.remove('on'),2600)}
+
+/* filters */
+let rng='all',sub='',q='';
+function drawTabs(){
+ $('#tabs').innerHTML=[['all','All',P.length]].concat(D.ranges.map(r=>[r.id,r.name,P.filter(p=>p.r==r.id).length])).map(([k,n,c])=>`<button data-k="${k}" aria-pressed="${k==rng}">${esc(n)}<span>${c}</span></button>`).join('');
+ const subs=[...new Set(P.filter(p=>rng=='all'||p.r==rng).map(p=>p.s))];
+ $('#side').innerHTML=`<h4>${rng=='all'?'All categories':esc(RN[rng])}</h4>`+[['','All',P.filter(p=>rng=='all'||p.r==rng).length]].concat(subs.map(s=>[s,s,P.filter(p=>p.s==s).length])).map(([k,n,c])=>`<button data-s="${esc(k)}" aria-pressed="${k==sub}">${esc(n)}<span>${c}</span></button>`).join('');
+}
+const sel={};
+function card(p){const z=sel[p.k]??p.z[0];
+ return `<article class="card" data-k="${p.k}"><button class="im" data-open aria-label="View ${esc(p.n)}"><img src="img/p/${p.k}.webp" alt="" loading="lazy"></button><small>${esc(p.s)}</small><h3><button data-open>${esc(p.n)}</button></h3><div class="zs" role="group" aria-label="Size">${p.z.map(s=>`<button data-z="${esc(s)}" aria-pressed="${s==z}">${esc(s)}</button>`).join('')}</div><div class="buy"><div class="qty"><button data-d="-1" aria-label="Less">−</button><input value="1" inputmode="numeric" aria-label="Quantity"><button data-d="1" aria-label="More">+</button></div><button class="btn dk add">Add to cart</button></div></article>`}
+function drawGrid(){
+ const t=q.trim().toLowerCase();
+ const L=P.filter(p=>(rng=='all'||p.r==rng)&&(!sub||p.s==sub)&&(!t||(p.n+' '+p.s+' '+RN[p.r]+' '+p.z.join(' ')).toLowerCase().includes(t)));
+ $('#grid').innerHTML=L.map(card).join('');
+ $('#none').style.display=L.length?'none':'block';
+ $('#cnt').innerHTML=`<b>${L.length}</b> of ${P.length} products`;
+ $('#clr').hidden=rng=='all'&&!sub&&!t;
+}
+const go=()=>{drawTabs();drawGrid()};
+$('#tabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;rng=b.dataset.k;sub='';try{history.replaceState(null,'',rng=='all'?location.pathname:'#'+rng)}catch(_){}go();scrollTo({top:Math.min(scrollY,$('#shop').offsetTop-130),behavior:'smooth'})};
+$('#side').onclick=e=>{const b=e.target.closest('button');if(!b)return;sub=b.dataset.s;go()};
+$('#q').oninput=e=>{q=e.target.value;drawGrid()};
+$('#clr').onclick=()=>{rng='all';sub='';q='';$('#q').value='';go()};
+
+/* grid interactions */
+$('#grid').addEventListener('click',e=>{
+ const c=e.target.closest('.card');if(!c)return;const p=byK(c.dataset.k);
+ const zb=e.target.closest('[data-z]');if(zb){sel[p.k]=zb.dataset.z;c.querySelectorAll('[data-z]').forEach(b=>b.setAttribute('aria-pressed',b==zb));return}
+ const d=e.target.closest('[data-d]');if(d){const i=c.querySelector('.qty input');i.value=clampQ(+i.value+ +d.dataset.d);return}
+ if(e.target.closest('[data-open]'))return openP(p);
+ const a=e.target.closest('.add');if(a){addLine(p.k,sel[p.k]??p.z[0],clampQ(c.querySelector('.qty input').value));c.querySelector('.qty input').value=1;a.classList.add('done');a.textContent='Added ✓';setTimeout(()=>{a.classList.remove('done');a.textContent='Add to cart'},1400)}
+});
+$('#grid').addEventListener('change',e=>{if(e.target.matches('.qty input'))e.target.value=clampQ(e.target.value)});
+
+/* product dialog */
+const dlg=$('#dlg');let cur=null;
+function openP(p){cur=p;const sk=spotOf(p),s=sk&&SPS[sk],pic=dlg.querySelector('.pic');
+ pic.classList.toggle('co',!sk);pic.querySelector('.mi').src=sk?`img/s/${sk}.webp`:`img/p/${p.k}.webp`;pic.querySelector('.mi').alt=p.n;pic.querySelector('.thumb img').src=`img/p/${p.k}.webp`;
+ dlg.querySelector('small').textContent=RN[p.r]+' · '+p.s;dlg.querySelector('h3').textContent=p.n;
+ dlg.querySelector('.d').textContent=s?s.d:(p.z.length>1?`Available in ${p.z.length} sizes.`:'Ask us about stock and installation.');
+ dlg.querySelector('ul').innerHTML=s?s.f.map(f=>`<li><b>${esc(f[0])}</b> · ${esc(f[1])}</li>`).join(''):'';
+ const z=sel[p.k]??p.z[0];dlg.querySelector('.zs').innerHTML=p.z.map(x=>`<button data-z="${esc(x)}" aria-pressed="${x==z}">${esc(x)}</button>`).join('');
+ $('#dq').value=1;dlg.showModal()}
+dlg.addEventListener('click',e=>{if(e.target==dlg)return dlg.close();
+ const zb=e.target.closest('[data-z]');if(zb){sel[cur.k]=zb.dataset.z;dlg.querySelectorAll('[data-z]').forEach(b=>b.setAttribute('aria-pressed',b==zb));const cb=$(`.card[data-k="${cur.k}"] [data-z="${CSS.escape(zb.dataset.z)}"]`);cb&&cb.parentNode.querySelectorAll('[data-z]').forEach(b=>b.setAttribute('aria-pressed',b==cb));return}
+ const d=e.target.closest('[data-d]');if(d){$('#dq').value=clampQ(+$('#dq').value+ +d.dataset.d);return}});
+dlg.querySelector('.x').onclick=()=>dlg.close();
+$('#dadd').onclick=()=>{addLine(cur.k,sel[cur.k]??cur.z[0],clampQ($('#dq').value));dlg.close()};
+
+/* cart drawer */
+function drawCart(){
+ const n=count();$('#cartN').textContent=n;$('#fabN').textContent=n+(n==1?' item':' items');$('#fab').classList.toggle('on',n>0);$('#tot').textContent=n;
+ $('#lines').innerHTML=cart.length?cart.map((l,i)=>{const p=byK(l.k);return `<div class="ln" data-i="${i}"><img src="img/p/${p.k}.webp" alt=""><div><b>${esc(p.n)}</b><small>${esc(l.z)}</small><br><button class="rm" data-rm>Remove</button></div><div class="qty"><button data-d="-1" aria-label="Less">−</button><input value="${l.q}" inputmode="numeric" aria-label="Quantity"><button data-d="1" aria-label="More">+</button></div></div>`}).join(''):'<div id="empty"><b>Your cart is empty</b>Add products from the shop and send the list to us on WhatsApp.</div>';
+ $('#co').style.display=cart.length?'grid':'none';
+}
+$('#lines').addEventListener('click',e=>{const r=e.target.closest('.ln');if(!r)return;const l=cart[r.dataset.i];
+ if(e.target.closest('[data-rm]')){cart.splice(r.dataset.i,1);save();drawCart();return}
+ const d=e.target.closest('[data-d]');if(d){const v=l.q+ +d.dataset.d;if(v<1){cart.splice(r.dataset.i,1)}else l.q=clampQ(v);save();drawCart()}});
+$('#lines').addEventListener('change',e=>{const r=e.target.closest('.ln');if(!r)return;cart[r.dataset.i].q=clampQ(e.target.value);save();drawCart()});
+const open=()=>{$('#toast').classList.remove('on');document.body.classList.add('cart');$('#drawer').setAttribute('aria-hidden','false');$('#msg').textContent='';setTimeout(()=>$('#cx').focus(),300)};
+const close=()=>{document.body.classList.remove('cart');$('#drawer').setAttribute('aria-hidden','true')};
+$('#cartB').onclick=open;$('#fab').onclick=open;$('#tview').onclick=open;$('#cx').onclick=close;$('#scrim').onclick=close;
+addEventListener('keydown',e=>{if(e.key=='Escape'&&document.body.classList.contains('cart'))close()});
+
+/* message */
+function orderText(){
+ const lines=cart.map((l,i)=>{const p=byK(l.k);return `${i+1}. ${p.n} (${l.z}) × ${l.q}`});
+ const who=[$('#co-n').value.trim()&&'Name: '+$('#co-n').value.trim(),$('#co-p').value.trim()&&'Phone: '+$('#co-p').value.trim(),$('#co-d').value.trim()&&'Area: '+$('#co-d').value.trim()].filter(Boolean);
+ return ['Hello Megapower, I would like a quote for:','',...lines,'',`Total items: ${count()}`,...(who.length?['',...who]:[]),...($('#co-m').value.trim()?['','Notes: '+$('#co-m').value.trim()]:[])].join('\n');
+}
+$('#co').addEventListener('submit',e=>{e.preventDefault();if(!cart.length)return;
+ const u=WA+encodeURIComponent(orderText());
+ const a=document.createElement('a');a.href=u;a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();
+ $('#msg').innerHTML=`If WhatsApp didn't open, <a href="${u}" target="_blank" rel="noopener">tap here to send your list</a> or call +252 614 295 050.`});
+$('#cp').onclick=async()=>{try{await navigator.clipboard.writeText(orderText());$('#msg').textContent='List copied. Paste it into WhatsApp or an email.'}catch(e){$('#msg').textContent='Copy is blocked here. Use “Send on WhatsApp” instead.'}};
+
+/* hash: #cart or a range id */
+const fromHash=()=>{const h=location.hash.slice(1);if(h=='cart')open();else if(RN[h]){rng=h;sub='';go()}};
+addEventListener('hashchange',fromHash);
+
+addEventListener('claude:export',e=>e.detail.setRows('#grid',P.map(p=>({Range:RN[p.r],Category:p.s,Product:p.n,Sizes:p.z.join(', ')}))));
+go();drawCart();fromHash();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

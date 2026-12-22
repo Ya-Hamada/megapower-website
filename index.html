@@ -47,6 +47,7 @@ body.nh #ptools{top:0}
 #nav nav{display:flex;gap:26px;margin-left:auto;font-size:14px;color:rgba(255,255,255,.8)}
 #nav nav a{padding:10px 0;transition:color .2s}#nav nav a:hover{color:#fff}
 #nav .btn{min-height:36px;padding:0 16px;font-size:14px}
+#cartL b{min-width:20px;height:20px;border-radius:10px;background:var(--or);color:#160d00;font-size:12px;display:inline-grid;place-items:center;padding:0 6px}
 #menuB{display:none;margin-left:auto;width:44px;height:44px;border:0;background:none;color:#fff;cursor:pointer}
 #menuB span{display:block;width:20px;height:2px;background:#fff;margin:5px auto;transition:transform .4s var(--ease)}
 body.mo #menuB span:first-child{transform:translateY(3.5px) rotate(45deg)}body.mo #menuB span:last-child{transform:translateY(-3.5px) rotate(-45deg)}
@@ -57,11 +58,11 @@ body.mo #sheet{opacity:1;pointer-events:auto}body.mo #sheet a{transform:none}
 </style>
 <header id="nav"><div class="wrap">
 <a class="logo" href="#top" aria-label="Megapower home"><img src="img/logo-rev.svg" alt="Megapower Energy Solutions"></a>
-<nav aria-label="Main"><a href="#storage">Storage</a><a href="#ranges">Ranges</a><a href="#water">Water</a><a href="#products">Products</a><a href="#packages">Packages</a><a href="#work">Projects</a><a href="#visit">Visit</a></nav>
-<a class="btn or" href="#visit">Get a quote</a>
+<nav aria-label="Main"><a href="#storage">Storage</a><a href="#ranges">Ranges</a><a href="#water">Water</a><a href="products.html">Shop</a><a href="#packages">Packages</a><a href="#work">Projects</a><a href="#visit">Visit</a></nav>
+<a id="cartL" class="btn gh" href="products.html#cart" aria-label="Cart">Cart <b id="cartN">0</b></a><a class="btn or" href="#visit">Get a quote</a>
 <button id="menuB" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
 </div></header>
-<div id="sheet" aria-hidden="true"><a href="#storage">Storage</a><a href="#ranges">Ranges</a><a href="#water">Water</a><a href="#products">Products</a><a href="#packages">Packages</a><a href="#work">Projects</a><a href="#visit">Visit us</a></div>
+<div id="sheet" aria-hidden="true"><a href="#storage">Storage</a><a href="#ranges">Ranges</a><a href="#water">Water</a><a href="products.html">Shop</a><a href="#packages">Packages</a><a href="#work">Projects</a><a href="#visit">Visit us</a></div>
 
 <style>
 #top{position:relative;height:min(100svh,860px);min-height:560px;overflow:hidden;background:#000}
@@ -88,7 +89,7 @@ body.mo #sheet{opacity:1;pointer-events:auto}body.mo #sheet a{transform:none}
 <div class="cp wrap">
 <h1><span class="ln"><span>Sunlight,</span></span><span class="ln"><span>stored.</span></span></h1>
 <div class="sub"><p>Solar, battery and water systems for Somalia. Supplied from our Mogadishu showroom, installed by our own engineers, and looked after for years.</p>
-<div class="acts"><a class="btn or mg" href="#visit">Get a free survey</a><a class="btn gh mg" href="#products">Explore products</a></div></div>
+<div class="acts"><a class="btn or mg" href="#visit">Get a free survey</a><a class="btn gh mg" href="products.html">Shop products</a></div></div>
 </div>
 <div class="cue" aria-hidden="true"></div>
 </section>
@@ -292,8 +293,9 @@ body.mo #sheet{opacity:1;pointer-events:auto}body.mo #sheet a{transform:none}
 #chips button{flex:none;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:#fff;font:500 15px Inter,sans-serif;color:var(--ink);cursor:pointer;transition:background .25s,color .25s,border-color .25s}
 #chips button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
 #q{width:220px;min-height:44px;border-radius:999px;border:1px solid var(--line);background:var(--mist);padding:0 18px;font:16px Inter,sans-serif;color:var(--ink)}
-#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
-.pc{position:relative;border-radius:28px;background:var(--mist);padding:20px 22px 22px;cursor:pointer;display:flex;flex-direction:column;border:0;text-align:left;font:inherit;color:inherit;transition:transform .5s var(--ease),box-shadow .5s var(--ease),background .4s}
+#grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+@media(max-width:1000px){#grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pc{position:relative;border-radius:28px;text-decoration:none;background:var(--mist);padding:20px 22px 22px;cursor:pointer;display:flex;flex-direction:column;border:0;text-align:left;font:inherit;color:inherit;transition:transform .5s var(--ease),box-shadow .5s var(--ease),background .4s}
 .pc:hover{transform:translateY(-6px);background:#fff;box-shadow:0 30px 60px -30px rgba(11,10,26,.35)}
 .pc .im{height:160px;display:flex;align-items:center;justify-content:center;margin-bottom:16px;overflow:hidden}
 .pc .im img{max-height:144px;max-width:85%;width:auto;height:auto;object-fit:contain;transition:transform .8s var(--ease)}
@@ -318,15 +320,14 @@ dialog[open]{animation:dg .5s var(--ease)}
 #dlg .zs{display:flex;flex-wrap:wrap;gap:8px}
 #dlg .zs span{padding:8px 14px;border-radius:999px;background:var(--mist);font-size:15px;font-weight:500}
 #dlg .x{position:absolute;right:14px;top:14px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;font-size:22px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.12)}
-#dlg .btn{align-self:flex-start;margin-top:auto}
+#dlg .btn{align-self:flex-start}
 @media(max-width:700px){#dlg .in{grid-template-columns:1fr}#dlg .im{min-height:280px;padding:24px}#dlg .im img{max-height:220px}#dlg .tx{padding:26px 22px}}
 </style>
 <section id="products" class="lt">
-<div class="wrap hd"><h2 class="big rv">Find the part.</h2><p class="lede rv">Every product we stock, with the sizes we carry. Tap one to ask about price and availability.</p></div>
-<div id="ptools"><div class="wrap"><div id="chips" role="group" aria-label="Filter by range"></div><input id="q" type="search" placeholder="Search products" aria-label="Search products"></div></div>
-<div class="wrap"><div id="grid"></div><p id="none">Nothing matches that search. Try a size like “5 kW” or a word like “pump”.</p></div>
+<div class="wrap hd"><div><span class="eye rv">Shop</span><h2 class="big rv">Build your list.<br>Send it on WhatsApp.</h2></div><div class="rv" style="display:grid;gap:16px;justify-items:start"><p class="lede">Around fifty products in every size we stock. Add what you need to your cart and send the whole list to our team for a quote.</p><a class="btn dk" href="products.html">Open the shop →</a></div></div>
+<div class="wrap"><div id="grid"></div></div>
 </section>
-<dialog id="dlg" aria-label="Product details" data-lenis-prevent><div class="in"><div class="im"><img class="mi" alt=""><div class="co"><img alt=""></div></div><div class="tx"><small></small><h3></h3><p class="d" style="color:var(--soft)"></p><div class="zs"></div><a class="btn dk" target="_blank" rel="noopener">Ask on WhatsApp</a></div></div><button class="x" aria-label="Close">×</button></dialog>
+<dialog id="dlg" aria-label="Product details" data-lenis-prevent><div class="in"><div class="im"><img class="mi" alt=""><div class="co"><img alt=""></div></div><div class="tx"><small></small><h3></h3><p class="d" style="color:var(--soft)"></p><div class="zs"></div><div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:auto"><a class="btn dk shop" href="products.html">Shop these</a><a class="btn gh" style="background:var(--mist);color:var(--ink)" target="_blank" rel="noopener">Ask on WhatsApp</a></div></div></div><button class="x" aria-label="Close">×</button></dialog>
 
 <style>
 #packages{position:relative;background:var(--blk);padding:clamp(80px,12vh,130px) 0;overflow:hidden}
@@ -454,7 +455,7 @@ footer .cr{font-size:13px;color:rgba(255,255,255,.45);display:flex;flex-wrap:wra
 <footer><div class="wrap">
 <div class="g">
 <div><img src="img/logo-rev.svg" alt="Megapower Energy Solutions" style="height:30px;width:auto;margin-bottom:18px"><p style="color:rgba(255,255,255,.6);max-width:24em">Solar, storage and water systems, supplied and installed across Somalia from Mogadishu.</p></div>
-<div><h4>Products</h4><ul><li><a href="#storage">Batteries and inverters</a></li><li><a href="#water">Water pumping</a></li><li><a href="#products">All products</a></li><li><a href="#packages">Packages</a></li></ul></div>
+<div><h4>Products</h4><ul><li><a href="#storage">Batteries and inverters</a></li><li><a href="#water">Water pumping</a></li><li><a href="products.html">Shop all products</a></li><li><a href="#packages">Packages</a></li></ul></div>
 <div><h4>Company</h4><ul><li><a href="#work">Projects</a></li><li><a href="#how">How we work</a></li><li><a href="#visit">Showroom</a></li></ul></div>
 <div><h4>Contact</h4><ul><li>+252 614 295 050</li><li>info@megapower.so</li><li>Bakaaro Market, Mogadishu</li></ul></div>
 </div>
@@ -483,7 +484,7 @@ const words=$$('#say .w');
 /* ranges */
 
 const cnt=r=>D.products.filter(p=>p.r==r).length;
-$('#rtrk').innerHTML=D.ranges.map(r=>`<a class="rc" href="#products" data-r="${r.id}"><img src="img/r/${r.id}.webp" alt="" loading="lazy"><h3>${esc(r.name)}</h3><p>${esc(r.text)}</p><div class="n"><span>${cnt(r.id)} products</span><span>Explore →</span></div></a>`).join('');
+$('#rtrk').innerHTML=D.ranges.map(r=>`<a class="rc" href="products.html#${r.id}" data-r="${r.id}"><img src="img/r/${r.id}.webp" alt="" loading="lazy"><h3>${esc(r.name)}</h3><p>${esc(r.text)}</p><div class="n"><span>${cnt(r.id)} products</span><span>Explore →</span></div></a>`).join('');
 
 /* water specs */
 const SPK={submersible:1,solarpump:1,pumpinv:1};
@@ -500,35 +501,18 @@ const ft=$('#ftrk'),fstep=d=>ft.scrollBy({left:d*(ft.querySelector('.fc').offset
 $('#fp').onclick=()=>fstep(-1);$('#fn2').onclick=()=>fstep(1);
 ft.addEventListener('keydown',e=>{if(e.key=='ArrowRight')fstep(1);if(e.key=='ArrowLeft')fstep(-1)});
 
-/* products */
+/* shop teaser */
 const RN=Object.fromEntries(D.ranges.map(r=>[r.id,r.name]));
-let cur='all';
-$('#chips').innerHTML=[['all','All']].concat(D.ranges.map(r=>[r.id,r.name])).map(([k,n])=>`<button data-k="${k}" aria-pressed="${k=='all'}">${esc(n)}</button>`).join('');
-const drawP=()=>{
- const q=$('#q').value.trim().toLowerCase();
- const L=D.products.map((p,i)=>[p,i]).filter(([p])=>(cur=='all'||p.r==cur)&&(!q||(p.n+' '+p.s+' '+p.z.join(' ')).toLowerCase().includes(q)));
- $('#grid').innerHTML=L.map(([p,i])=>`<button class="pc" data-i="${i}"><div class="im"><img src="img/p/${p.k}.webp" alt="" loading="lazy"></div><small>${esc(p.s)}</small><h3>${esc(p.n)}</h3><div class="z">${p.z.length>1?`<b>${p.z.length} sizes</b> · ${esc(p.z[0])} to ${esc(p.z[p.z.length-1])}`:`<b>${esc(p.z[0])}</b>`}</div></button>`).join('');
- $('#none').style.display=L.length?'none':'block';
- clearTimeout(window.__rt);window.__rt=setTimeout(()=>window.ScrollTrigger&&ScrollTrigger.refresh(),250);
-};
-$('#chips').onclick=e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.k;$$('#chips button').forEach(x=>x.setAttribute('aria-pressed',x==b));drawP()};
-$('#q').oninput=drawP;
-drawP();
-$$('.rc').forEach(a=>a.addEventListener('click',()=>{cur=a.dataset.r;$$('#chips button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.k==cur));drawP()}));
+const FEAT=['battery_lithium_10_2_kwh','inverter_deye_5kw_lv','solar_620_w','submersible_pump_set_1_1_kw_1','solar_pump_inverter_15kw','air_conditioner_acdc_12000btu','solar_light_500w','combiner_box_10_in_1out'];
+$('#grid').innerHTML=FEAT.map(k=>D.products.find(p=>p.k==k)).filter(Boolean).map(p=>`<a class="pc" href="products.html#${p.r}"><div class="im"><img src="img/p/${p.k}.webp" alt="" loading="lazy"></div><small>${esc(p.s)}</small><h3>${esc(p.n)}</h3><div class="z">${p.z.length>1?`<b>${p.z.length} sizes</b> · ${esc(p.z[0])} to ${esc(p.z[p.z.length-1])}`:`<b>${esc(p.z[0])}</b>`}</div></a>`).join('');
+try{const c=JSON.parse(localStorage.getItem('mpCart')||'[]');$('#cartN').textContent=c.reduce((a,l)=>a+(l.q||0),0)}catch(e){}
 const dlg=$('#dlg');
-$('#grid').onclick=e=>{const c=e.target.closest('.pc');if(!c)return;const p=D.products[c.dataset.i];
- {const sk=spotOf(p),im=dlg.querySelector('.im'),mi=im.querySelector('.mi');im.classList.toggle('sc',!!sk);mi.src=sk?`img/s/${sk}.webp`:`img/p/${p.k}.webp`;mi.alt=p.n;im.querySelector('.co img').src=`img/p/${p.k}.webp`;im.querySelector('.co').style.display=''}
- dlg.querySelector('small').textContent=RN[p.r]+' · '+p.s;dlg.querySelector('h3').textContent=p.n;
- dlg.querySelector('.d').textContent=p.z.length>1?`Available in ${p.z.length} sizes. Ask us which one fits your system.`:'Ask us about price, stock and installation.';
- dlg.querySelector('.zs').innerHTML=p.z.map(z=>`<span>${esc(z)}</span>`).join('');
- dlg.querySelector('a').href=WA+encodeURIComponent(`Hello Megapower, I'd like a price for: ${p.n} (${p.z.join(', ')}).`);
- window.__ln&&__ln.stop();dlg.showModal()};
 dlg.querySelector('.x').onclick=()=>dlg.close();
 ft.addEventListener('click',e=>{const c=e.target.closest('.fc');if(!c)return;const s=SPS[c.dataset.k];
  const im=dlg.querySelector('.im');im.classList.add('sc');im.querySelector('.mi').src=`img/s/${s.k}.webp`;im.querySelector('.mi').alt=s.n;im.querySelector('.co').style.display='none';
  dlg.querySelector('small').textContent=RNm[s.r]||'';dlg.querySelector('h3').textContent=s.n;dlg.querySelector('.d').textContent=s.d;
  dlg.querySelector('.zs').innerHTML=s.f.map(f=>`<span><b>${esc(f[0])}</b> · ${esc(f[1])}</span>`).join('');
- dlg.querySelector('a').href=WA+encodeURIComponent(`Hello Megapower, I'd like to know more about your ${s.n.toLowerCase()}.`);
+ dlg.querySelector('a.gh').href=WA+encodeURIComponent(`Hello Megapower, I'd like to know more about your ${s.n.toLowerCase()}.`);dlg.querySelector('.shop').href='products.html#'+s.r;
  window.__ln&&__ln.stop();dlg.showModal()});dlg.addEventListener('close',()=>window.__ln&&__ln.start());
 dlg.addEventListener('click',e=>{if(e.target==dlg)dlg.close()});
 
