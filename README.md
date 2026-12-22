@@ -9,4 +9,4 @@ Static site for megapower.so: two pages (`index.html` and the shop, `products.ht
 
 Scroll animation uses GSAP + ScrollTrigger (cdnjs) and Lenis (jsdelivr).
 
-Deploying: push to `main`, then in the hosting panel pull the repository and copy `index.html`, `products.html` and `img/` into `public_html` (see `.cpanel.yml`).
+Deploying: push to `main`, then in the hosting panel pull the repository and copy `index.html`, `products.html`, `favicon.ico` and `img/` into `public_html` (see `.cpanel.yml`).

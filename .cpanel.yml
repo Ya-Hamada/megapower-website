@@ -4,4 +4,5 @@ deployment:
     - export DEPLOYPATH=/home/sites/40a/a/a3f26e4b16/public_html/
     - /bin/cp -R index.html $DEPLOYPATH
     - /bin/cp -R products.html $DEPLOYPATH
+    - /bin/cp -R favicon.ico $DEPLOYPATH
     - /bin/cp -R img $DEPLOYPATH
