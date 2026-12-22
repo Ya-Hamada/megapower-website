@@ -437,9 +437,9 @@ dialog[open]{animation:dg .5s var(--ease)}
 #inside{background:var(--mist);color:var(--ink);padding:clamp(80px,12vh,130px) 0}
 #inside .hd{max-width:720px;margin-bottom:clamp(36px,5vh,56px)}#inside .hd .lede{margin-top:18px}
 #inside .col{margin:0;border-radius:32px;overflow:hidden;aspect-ratio:1672/941;background:#ddd}#inside .col img{width:100%;height:100%;object-fit:cover}
-#visit .map{position:relative;margin-top:clamp(48px,7vh,80px);border-radius:32px;overflow:hidden;height:min(60vh,520px);background:#1a1830;border:1px solid rgba(255,255,255,.08)}#visit .map iframe{width:100%;height:100%;border:0;display:block}
-#visit .mc{position:absolute;left:20px;bottom:20px;display:flex;flex-direction:column;gap:4px;padding:18px 20px;border-radius:20px;background:rgba(5,4,13,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);max-width:calc(100% - 40px)}#visit .mc b{font:600 18px var(--hd)}#visit .mc span{font-size:15px;color:rgba(255,255,255,.78)}#visit .mc .btn{margin-top:12px;align-self:flex-start}
-@media(max-width:600px){#visit .map{height:70vh}#visit .mc{left:12px;right:12px;bottom:12px;max-width:none}}
+#visit .map{position:relative;margin-top:40px;border-radius:32px;overflow:hidden;aspect-ratio:16/11;background:#1a1830;border:1px solid rgba(255,255,255,.08)}#visit .map iframe{width:100%;height:100%;border:0;display:block}
+#visit .mc{position:absolute;left:14px;bottom:14px;display:flex;flex-direction:column;gap:2px;padding:12px 14px;border-radius:16px;background:rgba(5,4,13,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);max-width:calc(100% - 40px)}#visit .mc b{font:600 15px var(--hd)}#visit .mc span{font-size:13px;color:rgba(255,255,255,.8)}#visit .mc .btn{margin-top:10px;align-self:flex-start;min-height:44px;padding:0 16px;font-size:14px}
+@media(max-width:600px){#visit .map{aspect-ratio:auto;height:70vh}#visit .mc{left:12px;right:12px;bottom:12px;max-width:none}}
 #visit{position:relative;background:var(--blk);padding:clamp(80px,12vh,130px) 0}
 #visit .g{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(30px,5vw,70px);align-items:start}
 #visit .ph{position:relative;border-radius:32px;overflow:hidden;aspect-ratio:16/11}
@@ -468,7 +468,7 @@ textarea{min-height:110px;resize:vertical}
 <section id="visit"><div class="wrap g">
 <div><span class="eye rv">Visit or message us</span><h2 class="big rv">See it working.<br>Then decide.</h2>
 <p class="lede rv" style="margin-top:22px">Walk the showroom, talk to an engineer and see the equipment side by side before you buy.</p>
-<div class="ph rv" style="margin-top:40px"><img src="img/x/showroom2.webp" alt="Inside the bright Megapower showroom at Bakaaro Market" loading="lazy"><div><b>Bakaaro Market showroom</b><span>Howlwadaag Street, Mogadishu</span></div></div>
+<div class="map rv"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3987.269001957208!2d45.325388499999995!3d2.0483126!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3d58430f33e940bd%3A0x6888a6d2e9c139b5!2sMega%20power%20Energy%20solution!5e0!3m2!1sen!2sso!4v1797946325833!5m2!1sen!2sso" title="Google map showing the Megapower showroom at Bakaaro Market, Mogadishu" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><div class="mc"><b>Megapower showroom</b><span>Bakaaro Market, Howlwadaag Street, Mogadishu</span><a class="btn or" href="https://www.google.com/maps/dir/?api=1&amp;destination=2.0483126,45.3253885" target="_blank" rel="noopener">Get directions</a></div></div>
 <div class="ci rv"><div><b>Phone and WhatsApp</b><span>+252 614 295 050</span></div><div><b>Email</b><span>info@megapower.so</span></div><div><b>Showroom</b><span>Bakaaro Market, Mogadishu</span></div></div>
 </div>
 <form id="qf" class="rv" novalidate>
@@ -481,10 +481,6 @@ textarea{min-height:110px;resize:vertical}
 <p id="fmsg" aria-live="polite"></p>
 </form>
 </div>
-<div class="wrap"><div class="map rv">
-<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3987.269001957208!2d45.325388499999995!3d2.0483126!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3d58430f33e940bd%3A0x6888a6d2e9c139b5!2sMega%20power%20Energy%20solution!5e0!3m2!1sen!2sso!4v1797946325833!5m2!1sen!2sso" title="Google map showing the Megapower showroom at Bakaaro Market, Mogadishu" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-<div class="mc"><b>Megapower showroom</b><span>Bakaaro Market, Howlwadaag Street, Mogadishu</span><a class="btn or" href="https://www.google.com/maps/dir/?api=1&amp;destination=2.0483126,45.3253885" target="_blank" rel="noopener">Get directions</a></div>
-</div></div>
 </section>
 
 <style>
