@@ -86,7 +86,7 @@ body.mo #sheet{opacity:1;pointer-events:auto}body.mo #sheet a{transform:none}
 @keyframes cue{0%{opacity:0;transform:translateY(0)}40%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
 </style>
 <section id="top">
-<div class="fr"><img src="img/ai/hero.webp" alt="Megapower wall battery and hybrid inverter lit by a sunset glow" fetchpriority="high"></div>
+<div class="fr"><img src="img/ai/hero.webp?v=2" alt="Megapower wall battery and hybrid inverter lit by a sunset glow" fetchpriority="high"></div>
 <div class="cp wrap">
 <h1><span class="ln"><span>Sunlight,</span></span><span class="ln"><span>stored.</span></span></h1>
 <div class="sub"><p>Solar, battery and water systems for Somalia. Supplied from our Mogadishu showroom, installed by our own engineers, and looked after for years.</p>
@@ -167,7 +167,7 @@ body.mo #sheet{opacity:1;pointer-events:auto}body.mo #sheet a{transform:none}
 @media(max-width:900px){#life .fr{clip-path:none}#life .fr img{transform:none;object-position:62% 50%}#life .c{opacity:1;left:20px}}
 </style>
 <section id="life">
-<div class="fr"><img src="img/ai/home.webp" alt="A Somali family watching TV at night in a living room powered by a wall battery and hybrid inverter" loading="lazy"></div>
+<div class="fr"><img src="img/ai/home.webp?v=2" alt="A Somali family watching TV at night in a living room powered by a wall battery and hybrid inverter" loading="lazy"></div>
 <div class="c"><h2>Movie night, even when the grid isn't.</h2><p>Battery and inverter sit quietly on the wall. The fan turns, the TV glows and the city outside can do what it likes.</p></div>
 </section>
 
@@ -205,7 +205,7 @@ body.mo #sheet{opacity:1;pointer-events:auto}body.mo #sheet a{transform:none}
 <div class="wrap"><span class="eye rv">Mono solar panels</span><h2 class="rv"><span>275 W to 640 W.</span></h2>
 <p class="lede rv">Nine panel sizes, so the array fits your roof, your loads and your budget instead of the other way round.</p>
 <div class="zs rv"><span>275 W</span><span>340 W</span><span>380 W</span><span>450 W</span><span>545 W</span><span>550 W</span><span>600 W</span><span>620 W</span><span>640 W</span></div></div>
-<div class="ph"><img src="img/ai/panel.webp" alt="Mono solar panel caught in a beam of golden light" loading="lazy"></div>
+<div class="ph"><img src="img/ai/panel.webp?v=2" alt="Mono solar panel caught in a beam of golden light" loading="lazy"></div>
 </section>
 
 <style>
@@ -253,7 +253,7 @@ body.mo #sheet{opacity:1;pointer-events:auto}body.mo #sheet a{transform:none}
 @media(max-width:900px){#water .g{grid-template-columns:1fr}#water .ph{position:relative;top:0;aspect-ratio:4/3}}
 </style>
 <section id="water"><div class="wrap g">
-<div class="ph rv"><img src="img/ai/pump.webp" alt="Solar-powered pump watering a farm at dusk" loading="lazy"><div class="tag"><b>Solar water pumping</b>From the borehole to the field, running on nothing but daylight.</div></div>
+<div class="ph rv"><img src="img/ai/pump.webp?v=2" alt="Solar-powered pump watering a farm at dusk" loading="lazy"><div class="tag"><b>Solar water pumping</b>From the borehole to the field, running on nothing but daylight.</div></div>
 <div class="st">
 <div class="rv"><span class="eye">Water pumping</span><h2 class="mid">Water, lifted by the sun.</h2><p class="lede">Boreholes for villages and livestock, irrigation for farms, pressure for buildings. We size the pump, the drive and the panels together, so water flows whenever the sun is up, with no diesel to buy.</p></div>
 <div id="wsp"></div>
@@ -504,7 +504,7 @@ const words=$$('#say .w');
 /* ranges */
 
 const cnt=r=>D.products.filter(p=>p.r==r).length;
-$('#rtrk').innerHTML=D.ranges.map(r=>`<a class="rc" href="products.html#${r.id}" data-r="${r.id}"><img src="img/r/${r.id}.webp" alt="" loading="lazy"><h3>${esc(r.name)}</h3><p>${esc(r.text)}</p><div class="n"><span>${cnt(r.id)} products</span><span>Explore →</span></div></a>`).join('');
+$('#rtrk').innerHTML=D.ranges.map(r=>`<a class="rc" href="products.html#${r.id}" data-r="${r.id}"><img src="img/r/${r.id}.webp?v=2" alt="" loading="lazy"><h3>${esc(r.name)}</h3><p>${esc(r.text)}</p><div class="n"><span>${cnt(r.id)} products</span><span>Explore →</span></div></a>`).join('');
 
 /* water specs */
 const SPK={submersible:1,solarpump:1,pumpinv:1};
