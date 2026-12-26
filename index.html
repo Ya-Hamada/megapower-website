@@ -354,6 +354,7 @@ dialog[open]{animation:dg .5s var(--ease)}
 .pk small{color:var(--or);font-weight:600;font-size:14px}
 .pk h3{font-size:26px;margin:8px 0 6px}
 .pk>p{color:rgba(255,255,255,.6);font-size:15px}
+.kim{margin:22px -8px 0;border-radius:18px;overflow:hidden;aspect-ratio:5/3;background:#0a0920}.kim img{width:100%;height:100%;object-fit:cover;display:block}
 .pk ul{list-style:none;margin:26px 0 30px;padding:0;display:grid;gap:12px;font-size:15px}
 .pk li{display:flex;gap:12px;align-items:flex-start;color:rgba(255,255,255,.88)}
 .pk li::before{content:"";flex:none;width:18px;height:18px;margin-top:2px;border-radius:50%;background:rgba(252,160,45,.18) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.5l2.6 2.5L13 6.5' fill='none' stroke='%23FCA02D' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
@@ -559,7 +560,9 @@ dlg.addEventListener('click',e=>{if(e.target==dlg)dlg.close()});
 
 /* packages */
 const PK=[["Home 6 kW","Lights, fans, TV, fridge and phones",["Deye 6 kW hybrid inverter","10 × 620 W solar panels","10.2 kWh lithium battery","Mounting, cabling and protection"]],["Business 12 kW","Shops, offices and clinics",["Deye 12 kW hybrid inverter","20 × 620 W solar panels","SE-F 16 kWh lithium battery","App monitoring"],1],["Off-grid starter","Homes and kiosks beyond the grid",["MUST 3.2 kW 24 V inverter","4 × 450 W solar panels","2 × 12 V 200 Ah batteries","Indoor LED lights"]],["Solar borehole 5.5 kW","Village water and livestock",["5.5 kW / 7.5 HP borehole pump","5.5 kW solar pump inverter","14 × 620 W solar panels","Controller box and cabling"]],["Irrigation 15 kW","Farms and irrigation schemes",["15 kW / 20 HP borehole pump","18.5 kW solar pump inverter","36 × 620 W solar panels","Combiner box and DC protection"],1],["Solar cold store","Shops, clinics and fishermen",["BD-258DC solar freezer","2 × 450 W solar panels","12 V 250 Ah battery","Wiring and protection"]]];
-$('#pks').innerHTML=PK.map(([n,f,l,h])=>`<article class="pk rv${h?' hot':''}">${h?'<span class="bd">Most asked for</span>':''}<small>For</small><h3>${esc(n)}</h3><p>${esc(f)}</p><ul>${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="ft"><span>Price on request · installed</span><a href="${WA+encodeURIComponent('Hello Megapower, I am interested in the '+n+' package.')}" target="_blank" rel="noopener">Enquire →</a></div></article>`).join('');
+const KIM=['home','business','offgrid','borehole','irrigation','cold'];
+const kitHTML=(i,l)=>`<figure class="kim"><img src="img/k/pk_${KIM[i]}.webp?v=4" alt="${esc('What is included: '+l.join(', '))}" loading="lazy" width="900" height="540"></figure>`;
+$('#pks').innerHTML=PK.map(([n,f,l,h],i)=>`<article class="pk rv${h?' hot':''}">${h?'<span class="bd">Most asked for</span>':''}<small>For</small><h3>${esc(n)}</h3><p>${esc(f)}</p>${kitHTML(i,l)}<ul>${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="ft"><span>Price on request · installed</span><a href="${WA+encodeURIComponent('Hello Megapower, I am interested in the '+n+' package.')}" target="_blank" rel="noopener">Enquire →</a></div></article>`).join('');
 $$('.pk').forEach(k=>k.addEventListener('pointermove',e=>{const r=k.getBoundingClientRect();k.style.setProperty('--mx',e.clientX-r.left+'px');k.style.setProperty('--my',e.clientY-r.top+'px')}));
 
 /* projects */
