@@ -74,7 +74,15 @@ body.mo #sheet{opacity:1;pointer-events:auto}body.mo #sheet a{transform:none}
 <style>
 #top{position:relative;height:min(100svh,860px);min-height:560px;overflow:hidden;background:#000}
 #top .fr{position:absolute;inset:0;overflow:hidden;will-change:clip-path}
-#top .fr img{width:100%;height:100%;object-fit:cover;object-position:72% 50%;transform:scale(1.12);animation:hz 2.6s var(--ease) forwards;will-change:transform}
+#top .scene{position:absolute;left:0;top:0;width:100%;height:100%;transform:scale(1.12);transform-origin:72% 50%;animation:hz 2.6s var(--ease) forwards;will-change:transform}
+#top .scene img,#top .scene .spill{position:absolute;inset:0;width:100%;height:100%;display:block}
+#top .scene .night{opacity:0}
+#top .sky{position:absolute;left:94.6%;top:0;width:5.6%;height:63%;overflow:hidden;background:linear-gradient(180deg,#8a6a78,#ffb347)}
+#top .sun{position:absolute;left:68%;top:52%;width:2.4vw;height:2.4vw;min-width:22px;min-height:22px;border-radius:50%;transform:translate(-50%,-50%);background:radial-gradient(circle,#fff8e0 0 38%,rgba(255,211,107,.9) 52%,rgba(255,170,60,0) 72%);box-shadow:0 0 40px 18px rgba(255,190,90,.55);will-change:top}
+#top .spill{pointer-events:none;mix-blend-mode:screen;opacity:.0;background:radial-gradient(ellipse 55% 75% at 100% var(--sy,52%),rgba(255,170,80,.55),rgba(255,140,60,.18) 45%,rgba(255,140,60,0) 70%)}
+#top .sunhint{position:absolute;right:clamp(20px,3vw,48px);bottom:26px;z-index:3;margin:0;font-size:13px;color:rgba(255,255,255,.75);letter-spacing:.02em;opacity:0;transition:opacity .8s}
+#top .sunhint.on{opacity:1}
+@media(hover:none){#top .sunhint{display:none}}
 @keyframes hz{to{transform:scale(1)}}
 #top .fr::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,4,13,.82) 0%,rgba(5,4,13,.35) 48%,rgba(5,4,13,0) 75%),linear-gradient(0deg,rgba(5,4,13,.85),rgba(5,4,13,0) 45%)}
 #top .cp{position:absolute;inset:auto 0 clamp(48px,8vh,90px);z-index:2}
@@ -92,7 +100,13 @@ body.mo #sheet{opacity:1;pointer-events:auto}body.mo #sheet a{transform:none}
 @keyframes cue{0%{opacity:0;transform:translateY(0)}40%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
 </style>
 <section id="top">
-<div class="fr"><img src="img/ai/hero.webp?v=3" alt="Megapower wall battery and hybrid inverter lit by a sunset glow" fetchpriority="high"></div>
+<div class="fr"><div class="scene" id="scene">
+<div class="sky" aria-hidden="true"><i class="sun"></i></div>
+<img class="day" src="img/ai/hero_day.webp?v=1" alt="Megapower wall battery and hybrid inverter lit by a sunset glow" fetchpriority="high">
+<img class="night" src="img/ai/hero_night.webp?v=1" alt="" aria-hidden="true">
+<i class="spill" aria-hidden="true"></i>
+</div></div>
+<p class="sunhint" aria-hidden="true">Move your cursor to raise and set the sun</p>
 <div class="cp wrap">
 <h1><span class="ln"><span>Sunlight,</span></span><span class="ln"><span>stored.</span></span></h1>
 <div class="sub"><p>Solar, battery and water systems for Somalia. Supplied from our Mogadishu showroom, installed by our own engineers, and looked after for years.</p>
@@ -516,6 +530,27 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const WA='https://wa.me/252614295050?text=';
 const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
 document.body.classList.remove('nojs');if(RM)document.body.classList.add('rm');
+/* hero: sun follows the cursor */
+(()=>{const top=$('#top'),sc=$('#scene');if(!sc)return;const IW=1672,IH=941,day=sc.querySelector('.day'),night=sc.querySelector('.night'),sky=sc.querySelector('.sky'),sun=sc.querySelector('.sun'),sp=sc.querySelector('.spill'),hint=$('.sunhint');
+ const fit=()=>{const W=top.clientWidth,H=top.clientHeight,k=Math.max(W/IW,H/IH),w=IW*k,h=IH*k;sc.style.width=w+'px';sc.style.height=h+'px';sc.style.left=((W-w)*.72)+'px';sc.style.top=((H-h)*.5)+'px'};fit();addEventListener('resize',fit);
+ const lerp=(a,b,t)=>a+(b-a)*t,hx=h=>[parseInt(h.slice(1,3),16),parseInt(h.slice(3,5),16),parseInt(h.slice(5,7),16)],
+ K=[[0,'#86b8e8','#fff0c4','#fffbe8'],[.5,'#8a6a78','#ffb347','#fff3c8'],[.62,'#3d2f5e','#ff7a3d','#ff9a4d'],[.8,'#141432','#4a3060','#ff6a3a'],[1,'#070918','#151a3a','#ff5a30']],
+ pal=p=>{let i=0;while(i<K.length-2&&p>K[i+1][0])i++;const a=K[i],b=K[i+1],t=Math.min(1,Math.max(0,(p-a[0])/(b[0]-a[0])));return [1,2,3].map(j=>{const c1=hx(a[j]),c2=hx(b[j]);return `rgb(${c1.map((v,n)=>Math.round(lerp(v,c2[n],t))).join(',')})`})},
+ ss=(a,b,x)=>{const t=Math.min(1,Math.max(0,(x-a)/(b-a)));return t*t*(3-2*t)};
+ let p=.5,tp=.5,run=false,vis=true;
+ const draw=()=>{const y=.12+p*.8;sun.style.top=(y/.63*100)+'%';const c=pal(p);sky.style.background=`linear-gradient(180deg,${c[0]},${c[1]})`;
+  sun.style.opacity=String(1-ss(.62,.72,p));sun.style.filter=`hue-rotate(${-p*18}deg)`;
+  night.style.opacity=String(ss(.55,.86,p));day.style.filter=p<.5?`brightness(${(1+.2*(.5-p)*2).toFixed(3)}) saturate(${(1-.15*(.5-p)*2).toFixed(3)})`:'none';
+  sp.style.setProperty('--sy',(y*100).toFixed(1)+'%');sp.style.opacity=String((Math.exp(-Math.pow((p-.42)/.2,2))*.9).toFixed(3))};
+ const tick=()=>{p+= (tp-p)*.08;draw();if(Math.abs(tp-p)>.001&&vis){requestAnimationFrame(tick)}else run=false};
+ const go=()=>{if(!run){run=true;requestAnimationFrame(tick)}};
+ draw();if(RM)return;
+ new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis)go()}).observe(top);
+ if(matchMedia('(hover:hover)').matches){let moved=0;setTimeout(()=>hint&&hint.classList.add('on'),2600);
+  addEventListener('pointermove',e=>{if(!vis)return;const r=top.getBoundingClientRect();if(e.clientY>r.bottom){tp=.5;go();return}tp=Math.min(1,Math.max(0,(e.clientY-Math.max(r.top,0))/(r.bottom-Math.max(r.top,0))*1.15-.05));go();if(++moved>25&&hint)hint.classList.remove('on')},{passive:true});
+  document.documentElement.addEventListener('pointerleave',()=>{tp=.5;go()});
+ }else{addEventListener('scroll',()=>{const r=top.getBoundingClientRect();tp=Math.min(1,.5+Math.max(0,-r.top)/r.height*1.1);go()},{passive:true})}
+})();
 
 /* words */
 const sp=$('[data-words]');
@@ -599,7 +634,7 @@ if(window.gsap&&window.ScrollTrigger&&!RM){
  /* hero: shrink into a card */
  gsap.timeline({scrollTrigger:{trigger:'#top',start:'top top',end:'bottom top',scrub:true}})
   .to('#top .fr',{clipPath:'inset(0% 3% 0% 3% round 32px)',ease:'none'},0)
-  .to('#top .fr img',{scale:1.1,yPercent:12,ease:'none'},0)
+  .to('#top .scene',{scale:1.1,yPercent:12,ease:'none'},0)
   .to('#top .cp',{yPercent:-18,ease:'none'},0)
   .to('#top .cue',{opacity:0,duration:.1},0);
  /* words */
