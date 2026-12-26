@@ -602,7 +602,7 @@ $$('.pk').forEach(k=>k.addEventListener('pointermove',e=>{const r=k.getBoundingC
 
 /* projects */
 const PJ=[['zeeytuun','Zeeytuun'],['hirshabeele','Hirshabeele'],['galgaduud','Galgaduud'],['market','Shaafici Market'],['cid','CID'],['hospital','Shaafici Hospital']];
-$('#wtrk').innerHTML=PJ.map(([k,n])=>`<article class="wk"><img src="img/pj/${k}.webp" alt="Megapower installation, ${esc(n)}" loading="lazy"><div><small>Installation</small><h3>${esc(n)}</h3></div></article>`).join('');
+$('#wtrk').innerHTML=PJ.map(([k,n])=>`<article class="wk"><img src="img/pj/${k}.webp?v=2" alt="Megapower installation, ${esc(n)}" loading="lazy"><div><small>Installation</small><h3>${esc(n)}</h3></div></article>`).join('');
 const wt=$('#wtrk'),step=d=>wt.scrollBy({left:d*(wt.querySelector('.wk').offsetWidth+20),behavior:'smooth'});
 $('#wp').onclick=()=>step(-1);$('#wn').onclick=()=>step(1);
 wt.addEventListener('keydown',e=>{if(e.key=='ArrowRight')step(1);if(e.key=='ArrowLeft')step(-1)});wt.tabIndex=0;
